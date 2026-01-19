@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Cardio Strength | Program Deep Dive | Get Fit</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#F97316",
+                        "background-light": "#f7f7f7",
+                        "background-dark": "#0f0f0f",
+                        "card-dark": "#141414",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <link rel="stylesheet" href="../css/styles.css" />
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-white font-display">
+
+    <nav
+        class="fixed top-0 w-full z-50 glass border-b border-white/5 px-6 lg:px-20 py-4 flex items-center justify-between">
+        <a href="../index.html" class="flex items-center gap-2">
+            <div class="size-8 bg-primary rounded flex items-center justify-center">
+                <span class="material-symbols-outlined text-white text-xl">fitness_center</span>
+            </div>
+            <h2 class="text-xl font-800 tracking-tighter uppercase italic">Get Fit</h2>
+        </a>
+        <div class="hidden md:flex items-center gap-8 desktop-nav">
+            <a class="text-sm font-semibold hover:text-primary transition-colors" href="disciplines.html">Programs</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors" href="coaches.html">Coaches</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors"
+                href="transformation.html">Transformation</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors" href="pricing.html">Pricing</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors" href="articles.html">Articles</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors"
+                href="testimonials.html">Testimonials</a>
+        </div>
+        <div class="flex items-center gap-3">
+            <button onclick="window.location.href='contact.html'"
+                class="bg-primary hover:bg-orange-600 px-6 py-2.5 rounded-lg text-sm font-bold tracking-tight transition-all btn-press">
+                Join Now
+            </button>
+            <button class="mobile-menu-btn" aria-label="Open menu">
+                <span class="material-symbols-outlined text-white">menu</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation Overlay -->
+    <div class="mobile-nav-backdrop"></div>
+    <div class="mobile-nav-overlay">
+        <a href="disciplines.html">Programs</a>
+        <a href="coaches.html">Coaches</a>
+        <a href="transformation.html">Transformation</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="articles.html">Articles</a>
+        <a href="testimonials.html">Testimonials</a>
+        <a href="contact.html" class="mt-4 bg-primary text-center rounded-lg">Join Now</a>
+    </div>
+
+    <section class="relative min-h-[85vh] flex items-end px-6 lg:px-20 pb-20 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <div class="w-full h-full bg-center bg-cover scale-105" data-alt="Dynamic cardio strength training action"
+                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDza4fgWPJXGfCsTa2U6PM-JOtk1pXu-6mh43g-FDY7uHVXYJbJ_dNCrX72UlwMfCMm64_jEle1qVC1f4zz4OrJcHWxlJ7uPmGCYpzhS1s3VVCfdKXkkqCnP0Y0FPmQyQ8c1Z-B14Hgek8Loz_uR6Z5IUdmf7i6566nyLl3De4iw9Oh7iFD77TddYgrAxOWavMrj4kWkNc9Z4sJYHSus5HZY2vvGy9_9jTjMj46e5rEvpD8u0CVQR8cU32r1h5uEQfCzYZhOg11_mM');">
+            </div>
+            <div class="absolute inset-0 hero-gradient"></div>
+        </div>
+        <div class="max-w-[1280px] mx-auto w-full relative z-10">
+            <div class="max-w-3xl">
+                <div class="flex items-center gap-3 mb-6">
+                    <span class="px-3 py-1 bg-primary text-[10px] font-black uppercase tracking-widest rounded-sm">Elite
+                        Program</span>
+                    <span class="text-gray-400 text-xs font-bold uppercase tracking-widest">12 Week Intensive</span>
+                </div>
+                <h1 class="text-6xl lg:text-8xl font-800 leading-[0.95] tracking-tighter uppercase italic mb-8">
+                    Cardio <br /><span class="text-primary">Strength</span>
+                </h1>
+                <p class="text-gray-300 text-xl max-w-2xl leading-relaxed mb-10 font-medium">
+                    Master the art of explosive endurance. Our flagship hybrid regimen fuses high-intensity metabolic
+                    conditioning with foundational strength protocols for the ultimate athletic physique.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <button
+                        class="bg-primary hover:bg-orange-600 px-10 py-5 rounded-lg text-base font-bold flex items-center gap-2 transition-all">
+                        <span>Begin Your Journey</span>
+                        <span class="material-symbols-outlined text-xl">arrow_forward</span>
+                    </button>
+                    <div class="flex items-center gap-4 px-6 border-l border-white/20">
+                        <div>
+                            <p class="text-2xl font-800">4.9/5</p>
+                            <p class="text-[10px] text-gray-400 uppercase tracking-widest">Member Rating</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 lg:px-20 bg-background-dark relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-1/3 h-full cinematic-glow opacity-20 pointer-events-none"></div>
+        <div class="max-w-[1280px] mx-auto">
+            <div class="grid lg:grid-cols-2 gap-20 items-center">
+                <div class="relative">
+                    <div
+                        class="aspect-[4/5] rounded-2xl overflow-hidden border border-white/10 grayscale hover:grayscale-0 transition-all duration-700">
+                        <div class="w-full h-full bg-center bg-cover" data-alt="Athlete performing explosive movement"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDXU4kA7eYsfz8j1zTlHxLCKpNa464I6zfgSSQNe4X6A812WwhdNWuyItR9t6xn1jFKfgk_wroyyNp6sY49auAyOXgzF0fYEB9YQbTc05G26OkCCIQfYI-2k3nucsdPbbywN4sU1IfdKp71YQ5wAfmi4MuFfx5O_8x-BYShJhVrP_1GdPZ1hJReZ4D2PqKSs5IPt07d39aX9Q-M7L9go4siDH_ESOr5PBqVpoEK3s6DjdWc7CRjfZHgt8ZlbxVMK4RcAAE18x2Xn2c');">
+                        </div>
+                    </div>
+                    <div class="absolute -bottom-10 -right-10 glass p-8 rounded-2xl hidden md:block max-w-[280px]">
+                        <span class="material-symbols-outlined text-primary text-4xl mb-4">bolt</span>
+                        <p class="text-lg font-bold italic uppercase tracking-tight">Metabolic Fire</p>
+                        <p class="text-gray-400 text-sm mt-2 leading-relaxed">Burn up to 800 calories per session while
+                            stimulating significant lean muscle growth through EPOC effects.</p>
+                    </div>
+                </div>
+                <div class="flex flex-col gap-10">
+                    <div>
+                        <span class="text-primary font-bold uppercase tracking-[0.3em] text-xs">The Objective</span>
+                        <h2 class="text-4xl lg:text-5xl font-800 uppercase italic mt-4 leading-tight">Why Choose
+                            <br />Cardio Strength?
+                        </h2>
+                        <p class="text-gray-400 mt-6 text-lg leading-relaxed">Traditional training often forces a choice
+                            between size and stamina. This program eliminates that compromise, utilizing undulating
+                            periodization to enhance both systems simultaneously.</p>
+                    </div>
+                    <div class="grid gap-8">
+                        <div class="flex gap-6 group">
+                            <div
+                                class="size-14 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center shrink-0 group-hover:border-primary/50 transition-colors">
+                                <span class="material-symbols-outlined text-primary text-3xl">timer</span>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold uppercase italic tracking-tight">V02 Max Optimization</h4>
+                                <p class="text-gray-400 mt-1 leading-relaxed">Increase your oxygen efficiency and
+                                    recovery time between high-intensity intervals through scientifically backed
+                                    conditioning.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-6 group">
+                            <div
+                                class="size-14 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center shrink-0 group-hover:border-primary/50 transition-colors">
+                                <span class="material-symbols-outlined text-primary text-3xl">fitness_center</span>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold uppercase italic tracking-tight">Functional Hypertrophy
+                                </h4>
+                                <p class="text-gray-400 mt-1 leading-relaxed">Build muscle that isn't just for show. Our
+                                    compound lifting protocols focus on power output and structural integrity.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-6 group">
+                            <div
+                                class="size-14 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center shrink-0 group-hover:border-primary/50 transition-colors">
+                                <span class="material-symbols-outlined text-primary text-3xl">psychology</span>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold uppercase italic tracking-tight">Neuromuscular Adaption
+                                </h4>
+                                <p class="text-gray-400 mt-1 leading-relaxed">Train your brain to recruit motor units
+                                    more effectively, resulting in faster movements and sharper reflexes.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 lg:px-20 border-y border-white/5">
+        <div class="max-w-[1280px] mx-auto">
+            <div class="text-center mb-16">
+                <span class="text-primary font-bold uppercase tracking-[0.3em] text-xs">The Roadmap</span>
+                <h2 class="text-4xl lg:text-5xl font-800 uppercase italic mt-4">12-Week Curriculum</h2>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="glass p-10 rounded-2xl relative group overflow-hidden">
+                    <div class="absolute -top-4 -right-4 text-7xl font-900 text-white/5 italic">01</div>
+                    <h3 class="text-2xl font-800 uppercase italic mb-6">Phase I: Foundation</h3>
+                    <p class="text-gray-400 mb-8 leading-relaxed">Weeks 1-4 focus on aerobic base building and
+                        perfecting technical form in the big three lifts. We establish your baseline metrics.</p>
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-3 text-sm font-medium"><span
+                                class="material-symbols-outlined text-primary text-lg">check_circle</span> Movement
+                            Screenings</li>
+                        <li class="flex items-center gap-3 text-sm font-medium"><span
+                                class="material-symbols-outlined text-primary text-lg">check_circle</span> Steady-state
+                            conditioning</li>
+                        <li class="flex items-center gap-3 text-sm font-medium"><span
+                                class="material-symbols-outlined text-primary text-lg">check_circle</span> Eccentric
+                            strength focus</li>
+                    </ul>
+                </div>
+                <div class="glass border-primary/30 p-10 rounded-2xl relative group overflow-hidden bg-primary/5">
+                    <div class="absolute -top-4 -right-4 text-7xl font-900 text-white/10 italic">02</div>
+                    <h3 class="text-2xl font-800 uppercase italic mb-6 text-primary">Phase II: Power</h3>
+                    <p class="text-gray-300 mb-8 leading-relaxed">Weeks 5-8 shift toward explosive power. We introduce
+                        plyometrics and high-velocity intervals to spike your metabolic rate.</p>
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-3 text-sm font-medium"><span
+                                class="material-symbols-outlined text-primary text-lg">check_circle</span> Olympic
+                            lifting basics</li>
+                        <li class="flex items-center gap-3 text-sm font-medium"><span
+                                class="material-symbols-outlined text-primary text-lg">check_circle</span> Tabata-style
+                            finishers</li>
+                        <li class="flex items-center gap-3 text-sm font-medium"><span
+                                class="material-symbols-outlined text-primary text-lg">check_circle</span> Increased
+                            volume cycles</li>
+                    </ul>
+                </div>
+                <div class="glass p-10 rounded-2xl relative group overflow-hidden">
+                    <div class="absolute -top-4 -right-4 text-7xl font-900 text-white/5 italic">03</div>
+                    <h3 class="text-2xl font-800 uppercase italic mb-6">Phase III: Peak</h3>
+                    <p class="text-gray-400 mb-8 leading-relaxed">Weeks 9-12 are about refinement and testing. Maximum
+                        intensity combined with precision nutrition to reveal your results.</p>
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-3 text-sm font-medium"><span
+                                class="material-symbols-outlined text-primary text-lg">check_circle</span> 1RM Strength
+                            Testing</li>
+                        <li class="flex items-center gap-3 text-sm font-medium"><span
+                                class="material-symbols-outlined text-primary text-lg">check_circle</span> Advanced
+                            superset logic</li>
+                        <li class="flex items-center gap-3 text-sm font-medium"><span
+                                class="material-symbols-outlined text-primary text-lg">check_circle</span> Final body
+                            transformation scan</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 lg:px-20 bg-background-dark">
+        <div class="max-w-[1280px] mx-auto">
+            <div class="flex flex-col lg:flex-row justify-between items-end gap-8 mb-16">
+                <div class="max-w-xl">
+                    <span class="text-primary font-bold uppercase tracking-[0.3em] text-xs">Availability</span>
+                    <h2 class="text-4xl lg:text-5xl font-800 uppercase italic mt-4 leading-tight">Weekly Session
+                        Schedule</h2>
+                    <p class="text-gray-400 mt-6 leading-relaxed">Multiple slots designed to fit into the schedules of
+                        high-performing professionals. Choose the cohort that works for you.</p>
+                </div>
+                <div class="flex gap-4">
+                    <div class="flex flex-col items-center glass p-4 rounded-xl min-w-[100px]">
+                        <span class="text-primary font-bold text-2xl">08</span>
+                        <span class="text-[10px] uppercase tracking-widest text-gray-500">Daily Slots</span>
+                    </div>
+                    <div class="flex flex-col items-center glass p-4 rounded-xl min-w-[100px]">
+                        <span class="text-primary font-bold text-2xl">12</span>
+                        <span class="text-[10px] uppercase tracking-widest text-gray-500">Max Capacity</span>
+                    </div>
+                </div>
+            </div>
+            <div class="overflow-x-auto">
+                <table class="w-full border-collapse">
+                    <thead>
+                        <tr class="border-b border-white/10">
+                            <th class="py-6 px-4 text-left text-xs uppercase tracking-[0.2em] font-bold text-gray-500">
+                                Time Block</th>
+                            <th class="py-6 px-4 text-left text-xs uppercase tracking-[0.2em] font-bold text-gray-500">
+                                Mon / Wed / Fri</th>
+                            <th class="py-6 px-4 text-left text-xs uppercase tracking-[0.2em] font-bold text-gray-500">
+                                Tue / Thu</th>
+                            <th class="py-6 px-4 text-left text-xs uppercase tracking-[0.2em] font-bold text-gray-500">
+                                Saturday</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-sm">
+                        <tr class="border-b border-white/5 hover:bg-white/5 transition-colors">
+                            <td class="py-6 px-4 font-bold text-gray-400 uppercase italic">Morning Peak</td>
+                            <td class="py-6 px-4 font-semibold">06:00 - 07:30 <br /><span
+                                    class="text-[10px] text-primary uppercase font-bold tracking-widest">Strength
+                                    Focus</span></td>
+                            <td class="py-6 px-4 font-semibold">06:30 - 07:30 <br /><span
+                                    class="text-[10px] text-gray-500 uppercase font-bold tracking-widest">Active
+                                    Recovery</span></td>
+                            <td class="py-6 px-4 font-semibold">08:00 - 10:00 <br /><span
+                                    class="text-[10px] text-orange-400 uppercase font-bold tracking-widest">Team
+                                    Blast</span></td>
+                        </tr>
+                        <tr class="border-b border-white/5 hover:bg-white/5 transition-colors">
+                            <td class="py-6 px-4 font-bold text-gray-400 uppercase italic">Executive Lunch</td>
+                            <td class="py-6 px-4 font-semibold">12:00 - 13:00 <br /><span
+                                    class="text-[10px] text-primary uppercase font-bold tracking-widest">HIIT
+                                    Intensive</span></td>
+                            <td class="py-6 px-4 font-semibold">12:00 - 13:00 <br /><span
+                                    class="text-[10px] text-primary uppercase font-bold tracking-widest">HIIT
+                                    Intensive</span></td>
+                            <td class="py-6 px-4 font-semibold text-gray-600 italic">Facility Maintenance</td>
+                        </tr>
+                        <tr class="border-b border-white/5 hover:bg-white/5 transition-colors">
+                            <td class="py-6 px-4 font-bold text-gray-400 uppercase italic">Evening Surge</td>
+                            <td class="py-6 px-4 font-semibold">18:00 - 19:30 <br /><span
+                                    class="text-[10px] text-primary uppercase font-bold tracking-widest">Strength
+                                    Focus</span></td>
+                            <td class="py-6 px-4 font-semibold">17:30 - 18:30 <br /><span
+                                    class="text-[10px] text-gray-500 uppercase font-bold tracking-widest">Mobility
+                                    Flow</span></td>
+                            <td class="py-6 px-4 font-semibold text-gray-600 italic">Closed</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 lg:px-20 relative overflow-hidden">
+        <div class="absolute inset-0 bg-primary/5 cinematic-glow"></div>
+        <div class="max-w-[1280px] mx-auto text-center relative z-10">
+            <h2 class="text-4xl lg:text-6xl font-800 uppercase italic leading-tight mb-8">Ready to Redefine <br />Your
+                Limits?</h2>
+            <p class="text-gray-400 max-w-2xl mx-auto mb-12 text-lg leading-relaxed">Join the next cohort starting
+                October 1st. Limited to 12 athletes per session to ensure personalized attention and elite results.</p>
+            <div class="flex flex-col sm:flex-row gap-6 justify-center">
+                <button
+                    class="bg-primary hover:bg-orange-600 px-12 py-5 rounded-lg text-lg font-bold transition-all shadow-[0_10px_40px_-10px_rgba(249,115,22,0.5)]">Claim
+                    Your Spot</button>
+                <button class="glass px-12 py-5 rounded-lg text-lg font-bold hover:bg-white/10 transition-all">Download
+                    Full Syllabus</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 px-6 lg:px-20 border-t border-white/5 bg-background-dark">
+        <div class="max-w-[1280px] mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <a href="../index.html" class="flex items-center gap-2">
+                <div class="size-6 bg-primary rounded flex items-center justify-center">
+                    <span class="material-symbols-outlined text-white text-sm">fitness_center</span>
+                </div>
+                <h2 class="text-lg font-800 tracking-tighter uppercase italic">Get Fit</h2>
+            </a>
+            <p class="text-gray-500 text-sm">© 2024 Get Fit Luxury Performance. Cardio Strength Specialized Regimen.</p>
+            <div class="flex gap-6">
+                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                        class="material-symbols-outlined">public</span></a>
+                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                        class="material-symbols-outlined">smart_display</span></a>
+                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                        class="material-symbols-outlined">alternate_email</span></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+
+</html>

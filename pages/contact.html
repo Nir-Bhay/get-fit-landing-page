@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Contact Get Fit Support | Elite Performance</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#F97316",
+                        "background-light": "#f7f7f7",
+                        "background-dark": "#0f0f0f",
+                        "card-dark": "#141414",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <link rel="stylesheet" href="../css/styles.css" />
+</head>
+
+<body class="bg-background-dark text-white font-display">
+
+    <nav
+        class="fixed top-0 w-full z-50 glass border-b border-white/5 px-6 lg:px-20 py-4 flex items-center justify-between">
+        <a href="../index.html" class="flex items-center gap-2">
+            <div class="size-8 bg-primary rounded flex items-center justify-center">
+                <span class="material-symbols-outlined text-white text-xl">fitness_center</span>
+            </div>
+            <h2 class="text-xl font-800 tracking-tighter uppercase italic">Get Fit</h2>
+        </a>
+        <div class="hidden md:flex items-center gap-8 desktop-nav">
+            <a class="text-sm font-semibold hover:text-primary transition-colors" href="disciplines.html">Programs</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors" href="coaches.html">Coaches</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors"
+                href="transformation.html">Transformation</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors" href="pricing.html">Pricing</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors" href="articles.html">Articles</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors"
+                href="testimonials.html">Testimonials</a>
+        </div>
+        <div class="flex items-center gap-3">
+            <button onclick="window.location.href='contact.html'"
+                class="bg-primary hover:bg-orange-600 px-6 py-2.5 rounded-lg text-sm font-bold tracking-tight transition-all btn-press">
+                Join Now
+            </button>
+            <button class="mobile-menu-btn" aria-label="Open menu">
+                <span class="material-symbols-outlined text-white">menu</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation Overlay -->
+    <div class="mobile-nav-backdrop"></div>
+    <div class="mobile-nav-overlay">
+        <a href="disciplines.html">Programs</a>
+        <a href="coaches.html">Coaches</a>
+        <a href="transformation.html">Transformation</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="articles.html">Articles</a>
+        <a href="testimonials.html">Testimonials</a>
+        <a href="contact.html" class="mt-4 bg-primary text-center rounded-lg">Join Now</a>
+    </div>
+
+    <section class="pt-32 pb-16 px-6 lg:px-20 relative overflow-hidden">
+        <div
+            class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full opacity-20 pointer-events-none cinematic-glow">
+        </div>
+        <div class="max-w-[1280px] mx-auto text-center">
+            <span class="text-primary font-bold uppercase tracking-[0.3em] text-xs fade-in-up block mb-4">Support
+                Center</span>
+            <h1 class="text-5xl lg:text-7xl font-800 leading-tight tracking-tighter uppercase italic mt-4 fade-in-up">
+                Get In Touch
+            </h1>
+            <p class="text-gray-400 text-lg max-w-2xl mx-auto mt-6 fade-in-up">
+                Our elite support team is here to assist you with your fitness journey. Reach out for membership
+                inquiries, training sessions, or facility tours.
+            </p>
+        </div>
+    </section>
+
+    <section class="py-12 px-6 lg:px-20 relative">
+        <div class="max-w-[1280px] mx-auto grid lg:grid-cols-12 gap-12">
+            <div class="lg:col-span-5 flex flex-col gap-10">
+                <div class="flex flex-col gap-8">
+                    <div class="flex gap-6 items-start">
+                        <div
+                            class="size-12 rounded bg-white/5 border border-white/10 flex items-center justify-center shrink-0">
+                            <span class="material-symbols-outlined text-primary">mail</span>
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-bold uppercase tracking-widest text-gray-500">Email Us</h4>
+                            <p class="text-xl font-semibold mt-1">support@getfit-elite.com</p>
+                            <p class="text-gray-400 text-sm mt-1">24/7 dedicated response team</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-6 items-start">
+                        <div
+                            class="size-12 rounded bg-white/5 border border-white/10 flex items-center justify-center shrink-0">
+                            <span class="material-symbols-outlined text-primary">call</span>
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-bold uppercase tracking-widest text-gray-500">Call Us</h4>
+                            <p class="text-xl font-semibold mt-1">+1 (888) 555-0123</p>
+                            <p class="text-gray-400 text-sm mt-1">Mon - Fri, 8:00am - 8:00pm</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-6 items-start">
+                        <div
+                            class="size-12 rounded bg-white/5 border border-white/10 flex items-center justify-center shrink-0">
+                            <span class="material-symbols-outlined text-primary">location_on</span>
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-bold uppercase tracking-widest text-gray-500">Flagship Location</h4>
+                            <p class="text-xl font-semibold mt-1">452 Elite Avenue, Downtown</p>
+                            <p class="text-gray-400 text-sm mt-1">Manhattan, NY 10013</p>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="relative w-full aspect-video rounded-2xl overflow-hidden border border-white/10 grayscale group cursor-pointer">
+                    <div class="w-full h-full bg-cover bg-center"
+                        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDXU4kA7eYsfz8j1zTlHxLCKpNa464I6zfgSSQNe4X6A812WwhdNWuyItR9t6xn1jFKfgk_wroyyNp6sY49auAyOXgzF0fYEB9YQbTc05G26OkCCIQfYI-2k3nucsdPbbywN4sU1IfdKp71YQ5wAfmi4MuFfx5O_8x-BYShJhVrP_1GdPZ1hJReZ4D2PqKSs5IPt07d39aX9Q-M7L9go4siDH_ESOr5PBqVpoEK3s6DjdWc7CRjfZHgt8ZlbxVMK4RcAAE18x2Xn2c'); opacity: 0.4;">
+                    </div>
+                    <div
+                        class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-all flex items-center justify-center">
+                        <div class="glass px-6 py-3 rounded-full flex items-center gap-2">
+                            <span class="material-symbols-outlined text-primary">explore</span>
+                            <span class="text-sm font-bold uppercase tracking-widest">Open Interactive Map</span>
+                        </div>
+                    </div>
+                    <div class="absolute bottom-4 left-4 right-4">
+                        <p class="text-[10px] text-gray-500 uppercase tracking-widest">© GET FIT MAP DATA 2024</p>
+                    </div>
+                </div>
+            </div>
+            <div class="lg:col-span-7">
+                <div class="glass p-8 lg:p-12 rounded-3xl border border-white/10 relative">
+                    <form class="flex flex-col gap-6">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div class="flex flex-col gap-2">
+                                <label class="text-xs font-bold uppercase tracking-widest text-gray-400">Full
+                                    Name</label>
+                                <input
+                                    class="bg-white/5 border border-white/10 rounded-xl px-4 py-3.5 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all"
+                                    placeholder="John Doe" type="text" />
+                            </div>
+                            <div class="flex flex-col gap-2">
+                                <label class="text-xs font-bold uppercase tracking-widest text-gray-400">Email
+                                    Address</label>
+                                <input
+                                    class="bg-white/5 border border-white/10 rounded-xl px-4 py-3.5 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all"
+                                    placeholder="john@example.com" type="email" />
+                            </div>
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <label class="text-xs font-bold uppercase tracking-widest text-gray-400">Primary
+                                Interest</label>
+                            <select
+                                class="bg-white/5 border border-white/10 rounded-xl px-4 py-3.5 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all text-gray-400 appearance-none">
+                                <option>Elite Strength Training</option>
+                                <option>High Intensity Cardio</option>
+                                <option>Fat Loss Transformation</option>
+                                <option>Athlete Performance</option>
+                                <option>Membership Inquiry</option>
+                            </select>
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <label class="text-xs font-bold uppercase tracking-widest text-gray-400">Your
+                                Message</label>
+                            <textarea
+                                class="bg-white/5 border border-white/10 rounded-xl px-4 py-3.5 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all resize-none"
+                                placeholder="How can our elite coaches help you today?" rows="5"></textarea>
+                        </div>
+                        <button
+                            class="bg-primary hover:bg-orange-600 w-full py-5 rounded-xl text-base font-800 uppercase italic tracking-widest transition-all shadow-lg shadow-primary/20"
+                            type="submit">
+                            Send Inquiry
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 lg:px-20 bg-background-dark overflow-hidden">
+        <div class="max-w-[1280px] mx-auto">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+                <div>
+                    <span class="text-primary font-bold uppercase tracking-[0.3em] text-xs">Exclusivity</span>
+                    <h2 class="text-4xl font-800 uppercase italic mt-4">Visit Our Flagship</h2>
+                </div>
+                <p class="text-gray-400 max-w-md">
+                    Step into a world of peak performance. Our flagship location features state-of-the-art equipment,
+                    luxury amenities, and our dedicated performance lab.
+                </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-4 h-auto md:h-[600px]">
+                <div
+                    class="md:col-span-2 md:row-span-2 rounded-2xl overflow-hidden border border-white/10 group relative min-h-[300px]">
+                    <div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDSu_BXll1Er43Di4VMadf8An0DimPZKH5IvZjFjtG6RHWkOzCCI0DpEwsSye3M9nivR70RjWc9Gkk1Ua_fRXnUgb320wEMfbUZ2RG0ij2QavGZGrCw_dAnRSaKSKTD6qLdh78juQn-s0nQqZgZfggeYS6kM3XFLo_9qoQV5uUyr88UJof5ZnKzXZGDTfFB_3dtyFD7B9zPat6P-vRlKbMbV1Ao83EL2DUE-78wUXuppRe-pZ7HaNBOTmosHkzZjIEOjTC1IdcsKBg');">
+                    </div>
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex items-end p-8">
+                        <p class="text-xl font-bold italic uppercase">The Strength Floor</p>
+                    </div>
+                </div>
+                <div class="rounded-2xl overflow-hidden border border-white/10 group relative min-h-[150px]">
+                    <div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCrVguGBavC741tTAhgkGLq0Rfv61kC-XfCrs2hYMDGpVIzU-Tw-d7ccS9HgfVgVMyy0TIW5rbBnFpRpYjRvl9d2K2GMBGh3CpH58B6uOZirrK5eUyFSYZ3crjlRtNjmKOIwmCQTD8OWlMuDpvWloKfUdfakiUxHV872AaY6XagNzpLIMyMLKILmAeYxFK1YR7qJLq-QSs6O-vZvYut1o6U9RmNNdevOy2ey85chDAGdAFwHQR8zugFZE2bqHAv8m3HZGIOu6ZUOEw');">
+                    </div>
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex items-end p-6">
+                        <p class="text-sm font-bold italic uppercase">Olympic Bay</p>
+                    </div>
+                </div>
+                <div class="rounded-2xl overflow-hidden border border-white/10 group relative min-h-[150px]">
+                    <div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDza4fgWPJXGfCsTa2U6PM-JOtk1pXu-6mh43g-FDY7uHVXYJbJ_dNCrX72UlwMfCMm64_jEle1qVC1f4zz4OrJcHWxlJ7uPmGCYpzhS1s3VVCfdKXkkqCnP0Y0FPmQyQ8c1Z-B14Hgek8Loz_uR6Z5IUdmf7i6566nyLl3De4iw9Oh7iFD77TddYgrAxOWavMrj4kWkNc9Z4sJYHSus5HZY2vvGy9_9jTjMj46e5rEvpD8u0CVQR8cU32r1h5uEQfCzYZhOg11_mM');">
+                    </div>
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex items-end p-6">
+                        <p class="text-sm font-bold italic uppercase">Cardio Deck</p>
+                    </div>
+                </div>
+                <div
+                    class="md:col-span-2 rounded-2xl overflow-hidden border border-white/10 group relative min-h-[200px]">
+                    <div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBpQgIbCphDQW7vvbr0-7tkADpK5pk8w1gFs994Js9Rlh13MSz4JV-Txo4SuU1xbHBBNeva3pJGJtNAyPHNgay_929Ydl4UgvHu9ZmrvZshHFi-qTRI56_XRxNEBfRHgRvxgnfInNAKC-rMXsIGwQD8bisi9_Pdq9ucsBuGG5-5sSwEJekqzf5YGEnm9-h6WidAj3l6zLkurJVX8PEgILmxJu7zGQgOm2THUW7yNJB_l6dYPdUdFVsj-iB2OpYz26clvzijfW7jxD0');">
+                    </div>
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex items-end p-8">
+                        <p class="text-lg font-bold italic uppercase">VIP Recovery Zone</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 px-6 lg:px-20 border-t border-white/5">
+        <div class="max-w-[1280px] mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <a href="../index.html" class="flex items-center gap-2">
+                <div class="size-6 bg-primary rounded flex items-center justify-center">
+                    <span class="material-symbols-outlined text-white text-sm">fitness_center</span>
+                </div>
+                <h2 class="text-lg font-800 tracking-tighter uppercase italic">Get Fit</h2>
+            </a>
+            <p class="text-gray-500 text-sm">© 2024 Get Fit Luxury Performance. All rights reserved.</p>
+            <div class="flex gap-6">
+                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                        class="material-symbols-outlined">public</span></a>
+                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                        class="material-symbols-outlined">smart_display</span></a>
+                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                        class="material-symbols-outlined">alternate_email</span></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+
+</html>

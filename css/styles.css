@@ -1,0 +1,300 @@
+/* Get Fit - Shared Styles */
+
+/* Base styles */
+body {
+    font-family: 'Manrope', sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Glassmorphism effect */
+.glass {
+    background: rgba(20, 20, 20, 0.7);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Cinematic glow effect */
+.cinematic-glow {
+    background: radial-gradient(circle at 50% 50%, rgba(249, 115, 22, 0.1) 0%, transparent 70%);
+}
+
+/* Hero gradient overlay */
+.hero-gradient {
+    background: linear-gradient(to bottom, rgba(15, 15, 15, 0.4), #0f0f0f);
+}
+
+/* Map gradient for contact page */
+.map-gradient {
+    background: linear-gradient(180deg, rgba(15, 15, 15, 0) 0%, rgba(15, 15, 15, 1) 100%);
+}
+
+/* Article gradient */
+.article-gradient {
+    background: linear-gradient(to top, rgba(15, 15, 15, 0.95) 0%, transparent 50%);
+}
+
+/* Smooth scroll behavior */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0f0f0f;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #333;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #F97316;
+}
+
+/* Material Symbols filled style */
+.material-symbols-outlined.fill-1 {
+    font-variation-settings: 'FILL' 1;
+}
+
+/* Fade In Up Animation */
+.fade-in-up {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.fade-in-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ============================================
+   RESPONSIVE UTILITIES
+   ============================================ */
+
+/* Mobile-first base adjustments */
+@media (max-width: 639px) {
+    .hero-title {
+        font-size: 2.5rem !important;
+        line-height: 1.1;
+    }
+
+    section {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+}
+
+/* Touch-friendly tap targets */
+@media (max-width: 768px) {
+
+    .nav-link,
+    button,
+    a {
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+    }
+}
+
+/* ============================================
+   MOBILE NAVIGATION
+   ============================================ */
+
+.mobile-menu-btn {
+    display: none;
+    width: 44px;
+    height: 44px;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease-out;
+}
+
+.mobile-menu-btn:hover {
+    background: rgba(249, 115, 22, 0.2);
+    border-color: #F97316;
+}
+
+@media (max-width: 768px) {
+    .mobile-menu-btn {
+        display: flex;
+    }
+
+    .desktop-nav {
+        display: none !important;
+    }
+}
+
+/* Mobile Nav Overlay */
+.mobile-nav-overlay {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 80%;
+    max-width: 320px;
+    height: 100vh;
+    background: rgba(15, 15, 15, 0.98);
+    backdrop-filter: blur(20px);
+    border-left: 1px solid rgba(255, 255, 255, 0.1);
+    z-index: 100;
+    transition: right 0.3s ease-out;
+    padding: 80px 24px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.mobile-nav-overlay.active {
+    right: 0;
+}
+
+.mobile-nav-overlay a {
+    padding: 16px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #fff;
+    border-radius: 8px;
+    transition: all 0.2s ease-out;
+}
+
+.mobile-nav-overlay a:hover {
+    background: rgba(249, 115, 22, 0.1);
+    color: #F97316;
+}
+
+.mobile-nav-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 99;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease-out;
+}
+
+.mobile-nav-backdrop.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* ============================================
+   MICRO-ANIMATIONS (Soft & Subtle)
+   ============================================ */
+
+/* Card Hover Lift */
+.card-hover {
+    transition: transform 0.25s ease-out, box-shadow 0.25s ease-out;
+}
+
+.card-hover:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 40px rgba(249, 115, 22, 0.15);
+}
+
+/* Scale on Hover */
+.hover-scale {
+    transition: transform 0.2s ease-out;
+}
+
+.hover-scale:hover {
+    transform: scale(1.02);
+}
+
+/* Glow on Hover */
+.hover-glow {
+    transition: box-shadow 0.25s ease-out, border-color 0.25s ease-out;
+}
+
+.hover-glow:hover {
+    box-shadow: 0 0 20px rgba(249, 115, 22, 0.3);
+    border-color: rgba(249, 115, 22, 0.5) !important;
+}
+
+/* Button Press Effect */
+.btn-press {
+    transition: transform 0.1s ease-out, background-color 0.2s ease-out;
+}
+
+.btn-press:active {
+    transform: scale(0.97);
+}
+
+/* Image Zoom on Hover */
+.img-zoom {
+    transition: transform 0.5s ease-out;
+}
+
+.img-zoom:hover {
+    transform: scale(1.05);
+}
+
+/* Staggered Fade Animation */
+.stagger-1 {
+    transition-delay: 0.1s;
+}
+
+.stagger-2 {
+    transition-delay: 0.2s;
+}
+
+.stagger-3 {
+    transition-delay: 0.3s;
+}
+
+.stagger-4 {
+    transition-delay: 0.4s;
+}
+
+.stagger-5 {
+    transition-delay: 0.5s;
+}
+
+.stagger-6 {
+    transition-delay: 0.6s;
+}
+
+/* Soft pulse for CTAs */
+@keyframes soft-pulse {
+
+    0%,
+    100% {
+        box-shadow: 0 0 0 0 rgba(249, 115, 22, 0.4);
+    }
+
+    50% {
+        box-shadow: 0 0 0 8px rgba(249, 115, 22, 0);
+    }
+}
+
+.pulse-soft {
+    animation: soft-pulse 2s ease-in-out infinite;
+}
+
+/* ============================================
+   ACCESSIBILITY: Reduced Motion
+   ============================================ */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    .fade-in-up {
+        opacity: 1;
+        transform: none;
+    }
+}

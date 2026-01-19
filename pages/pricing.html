@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Pricing Plans | Get Fit Elite</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#F97316",
+                        "background-dark": "#0f0f0f",
+                        "card-dark": "#141414",
+                        "charcoal": "#1A1A1A",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                },
+            },
+        }
+    </script>
+    <link rel="stylesheet" href="../css/styles.css" />
+</head>
+
+<body class="bg-background-dark text-white font-display">
+
+    <nav
+        class="fixed top-0 w-full z-50 glass border-b border-white/5 px-6 lg:px-20 py-4 flex items-center justify-between">
+        <a href="../index.html" class="flex items-center gap-2">
+            <div class="size-8 bg-primary rounded flex items-center justify-center">
+                <span class="material-symbols-outlined text-white text-xl">fitness_center</span>
+            </div>
+            <h2 class="text-xl font-extrabold tracking-tighter uppercase italic">Get Fit</h2>
+        </a>
+        <div class="hidden md:flex items-center gap-8 desktop-nav">
+            <a class="text-sm font-semibold hover:text-primary transition-colors" href="disciplines.html">Programs</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors" href="coaches.html">Coaches</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors"
+                href="transformation.html">Transformation</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors" href="pricing.html">Pricing</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors" href="articles.html">Articles</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors"
+                href="testimonials.html">Testimonials</a>
+        </div>
+        <div class="flex items-center gap-3">
+            <button onclick="window.location.href='contact.html'"
+                class="bg-primary hover:bg-orange-600 px-6 py-2.5 rounded-lg text-sm font-bold tracking-tight transition-all btn-press">
+                Join Now
+            </button>
+            <button class="mobile-menu-btn" aria-label="Open menu">
+                <span class="material-symbols-outlined text-white">menu</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation Overlay -->
+    <div class="mobile-nav-backdrop"></div>
+    <div class="mobile-nav-overlay">
+        <a href="disciplines.html">Programs</a>
+        <a href="coaches.html">Coaches</a>
+        <a href="transformation.html">Transformation</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="articles.html">Articles</a>
+        <a href="testimonials.html">Testimonials</a>
+        <a href="contact.html" class="mt-4 bg-primary text-center rounded-lg">Join Now</a>
+    </div>
+
+    <section class="relative h-[60vh] flex items-center justify-center text-center px-6 pt-20 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <div class="w-full h-full bg-cover bg-center grayscale opacity-30 scale-110"
+                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDSu_BXll1Er43Di4VMadf8An0DimPZKH5IvZjFjtG6RHWkOzCCI0DpEwsSye3M9nivR70RjWc9Gkk1Ua_fRXnUgb320wEMfbUZ2RG0ij2QavGZGrCw_dAnRSaKSKTD6qLdh78juQn-s0nQqZgZfggeYS6kM3XFLo_9qoQV5uUyr88UJof5ZnKzXZGDTfFB_3dtyFD7B9zPat6P-vRlKbMbV1Ao83EL2DUE-78wUXuppRe-pZ7HaNBOTmosHkzZjIEOjTC1IdcsKBg');">
+            </div>
+            <div class="absolute inset-0 bg-gradient-to-t from-background-dark via-background-dark/60 to-transparent">
+            </div>
+        </div>
+        <div class="relative z-10 max-w-3xl">
+            <span class="text-primary font-bold uppercase tracking-[0.4em] text-xs mb-4 block fade-in-up">Investment
+                Plans</span>
+            <h1
+                class="text-5xl lg:text-7xl font-extrabold uppercase italic tracking-tighter leading-none mb-6 fade-in-up">
+                Push Your <span class="text-primary">Boundaries</span>
+            </h1>
+            <p class="text-gray-400 text-lg max-w-xl mx-auto fade-in-up">
+                Choose a membership tier that aligns with your professional ambition and physical goals.
+            </p>
+        </div>
+    </section>
+
+    <section class="pb-24 px-6 lg:px-20 relative -mt-20 z-20">
+        <div class="max-w-[1280px] mx-auto">
+            <div class="flex flex-col items-center mb-16">
+                <div class="bg-charcoal p-1.5 rounded-full flex items-center gap-2 border border-white/5">
+                    <button class="px-8 py-2.5 rounded-full bg-primary text-sm font-bold">Monthly</button>
+                    <button
+                        class="px-8 py-2.5 rounded-full text-sm font-bold text-gray-400 hover:text-white transition-colors">Yearly</button>
+                </div>
+                <div
+                    class="mt-4 inline-flex items-center gap-2 bg-primary/10 text-primary border border-primary/20 px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">
+                    <span class="material-symbols-outlined text-sm">auto_awesome</span>
+                    Save 20% with Annual Billing
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 items-start">
+                <!-- Basic -->
+                <div
+                    class="bg-charcoal p-8 rounded-xl border border-white/5 flex flex-col gap-8 hover:border-white/20 transition-all">
+                    <div>
+                        <h3 class="text-lg font-bold uppercase italic text-gray-400">Basic</h3>
+                        <div class="mt-4 flex items-baseline gap-1">
+                            <span class="text-4xl font-extrabold">$49</span>
+                            <span class="text-gray-500 text-sm">/mo</span>
+                        </div>
+                    </div>
+                    <ul class="flex flex-col gap-4 text-sm text-gray-300 flex-grow">
+                        <li class="flex gap-3 items-center"><span
+                                class="material-symbols-outlined text-primary text-lg">check_circle</span> Unlimited Gym
+                            Access</li>
+                        <li class="flex gap-3 items-center"><span
+                                class="material-symbols-outlined text-primary text-lg">check_circle</span> Locker Room
+                            Access</li>
+                        <li class="flex gap-3 items-center"><span
+                                class="material-symbols-outlined text-primary text-lg">check_circle</span> Basic Mobile
+                            App</li>
+                        <li class="flex gap-3 items-center"><span
+                                class="material-symbols-outlined text-primary text-lg">check_circle</span> Free Wi-Fi
+                        </li>
+                        <li class="flex gap-3 items-center text-gray-600"><span
+                                class="material-symbols-outlined text-lg">cancel</span> Personal Training</li>
+                        <li class="flex gap-3 items-center text-gray-600"><span
+                                class="material-symbols-outlined text-lg">cancel</span> Nutrition Guide</li>
+                    </ul>
+                    <button
+                        class="w-full py-4 border border-white/10 rounded font-bold hover:bg-white/5 transition-colors uppercase tracking-widest text-xs">Select
+                        Plan</button>
+                </div>
+                <!-- Mid Package -->
+                <div
+                    class="bg-charcoal p-8 rounded-xl border-2 border-primary relative flex flex-col gap-8 transform lg:scale-105 shadow-2xl shadow-primary/10">
+                    <div
+                        class="absolute -top-4 left-1/2 -translate-x-1/2 bg-primary text-black px-4 py-1.5 rounded-full text-[10px] font-black uppercase tracking-widest whitespace-nowrap">
+                        Most Popular</div>
+                    <div>
+                        <h3 class="text-lg font-bold uppercase italic text-primary">Mid Package</h3>
+                        <div class="mt-4 flex items-baseline gap-1">
+                            <span class="text-4xl font-extrabold">$89</span>
+                            <span class="text-gray-500 text-sm">/mo</span>
+                        </div>
+                    </div>
+                    <ul class="flex flex-col gap-4 text-sm text-gray-300 flex-grow">
+                        <li class="flex gap-3 items-center"><span
+                                class="material-symbols-outlined text-primary text-lg">check_circle</span> All Basic
+                            Features</li>
+                        <li class="flex gap-3 items-center"><span
+                                class="material-symbols-outlined text-primary text-lg">check_circle</span> 4 Group
+                            Classes /mo</li>
+                        <li class="flex gap-3 items-center"><span
+                                class="material-symbols-outlined text-primary text-lg">check_circle</span> Nutrition
+                            E-Book</li>
+                        <li class="flex gap-3 items-center"><span
+                                class="material-symbols-outlined text-primary text-lg">check_circle</span> Towel Service
+                        </li>
+                        <li class="flex gap-3 items-center"><span
+                                class="material-symbols-outlined text-primary text-lg">check_circle</span> Sauna &amp;
+                            Steam Room</li>
+                        <li class="flex gap-3 items-center text-gray-600"><span
+                                class="material-symbols-outlined text-lg">cancel</span> Dedicated Coach</li>
+                    </ul>
+                    <button
+                        class="w-full py-4 bg-primary rounded font-bold hover:bg-orange-600 transition-colors uppercase tracking-widest text-xs">Join
+                        Today</button>
+                </div>
+                <!-- Pro -->
+                <div
+                    class="bg-charcoal p-8 rounded-xl border border-white/5 flex flex-col gap-8 hover:border-white/20 transition-all">
+                    <div>
+                        <h3 class="text-lg font-bold uppercase italic text-gray-400">Pro</h3>
+                        <div class="mt-4 flex items-baseline gap-1">
+                            <span class="text-4xl font-extrabold">$149</span>
+                            <span class="text-gray-500 text-sm">/mo</span>
+                        </div>
+                    </div>
+                    <ul class="flex flex-col gap-4 text-sm text-gray-300 flex-grow">
+                        <li class="flex gap-3 items-center"><span
+                                class="material-symbols-outlined text-primary text-lg">check_circle</span> All Mid
+                            Features</li>
+                        <li class="flex gap-3 items-center"><span
+                                class="material-symbols-outlined text-primary text-lg">check_circle</span> Unlimited
+                            Classes</li>
+                        <li class="flex gap-3 items-center"><span
+                                class="material-symbols-outlined text-primary text-lg">check_circle</span> 2 PT Sessions
+                            /mo</li>
+                        <li class="flex gap-3 items-center"><span
+                                class="material-symbols-outlined text-primary text-lg">check_circle</span> Custom Diet
+                            Plan</li>
+                        <li class="flex gap-3 items-center"><span
+                                class="material-symbols-outlined text-primary text-lg">check_circle</span> Biometric
+                            Testing</li>
+                        <li class="flex gap-3 items-center"><span
+                                class="material-symbols-outlined text-primary text-lg">check_circle</span> Guest Passes
+                            (2/mo)</li>
+                    </ul>
+                    <button
+                        class="w-full py-4 border border-white/10 rounded font-bold hover:bg-white/5 transition-colors uppercase tracking-widest text-xs">Select
+                        Plan</button>
+                </div>
+                <!-- Athlete -->
+                <div
+                    class="bg-charcoal p-8 rounded-xl border border-white/5 flex flex-col gap-8 hover:border-white/20 transition-all">
+                    <div>
+                        <h3 class="text-lg font-bold uppercase italic text-gray-400">Athlete</h3>
+                        <div class="mt-4 flex items-baseline gap-1">
+                            <span class="text-4xl font-extrabold">$299</span>
+                            <span class="text-gray-500 text-sm">/mo</span>
+                        </div>
+                    </div>
+                    <ul class="flex flex-col gap-4 text-sm text-gray-300 flex-grow">
+                        <li class="flex gap-3 items-center"><span
+                                class="material-symbols-outlined text-primary text-lg">check_circle</span> 24/7 VIP
+                            Access</li>
+                        <li class="flex gap-3 items-center"><span
+                                class="material-symbols-outlined text-primary text-lg">check_circle</span> Unlimited PT
+                            Sessions</li>
+                        <li class="flex gap-3 items-center"><span
+                                class="material-symbols-outlined text-primary text-lg">check_circle</span> Private
+                            Recovery Suite</li>
+                        <li class="flex gap-3 items-center"><span
+                                class="material-symbols-outlined text-primary text-lg">check_circle</span> Prep Meal
+                            Delivery</li>
+                        <li class="flex gap-3 items-center"><span
+                                class="material-symbols-outlined text-primary text-lg">check_circle</span> Blood Work
+                            Analysis</li>
+                        <li class="flex gap-3 items-center"><span
+                                class="material-symbols-outlined text-primary text-lg">check_circle</span> Competition
+                            Coaching</li>
+                    </ul>
+                    <button
+                        class="w-full py-4 border border-white/10 rounded font-bold hover:bg-white/5 transition-colors uppercase tracking-widest text-xs">Go
+                        Elite</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 lg:px-20 bg-background-dark overflow-x-auto">
+        <div class="max-w-[1280px] mx-auto">
+            <h2 class="text-3xl font-extrabold uppercase italic mb-12 text-center">Plan Comparison</h2>
+            <table class="w-full border-collapse">
+                <thead>
+                    <tr class="border-b border-white/10">
+                        <th class="py-6 px-4 text-left text-gray-400 font-bold uppercase tracking-wider text-sm">
+                            Features</th>
+                        <th class="py-6 px-4 text-center text-sm uppercase tracking-widest">Basic</th>
+                        <th class="py-6 px-4 text-center text-sm uppercase tracking-widest text-primary">Mid</th>
+                        <th class="py-6 px-4 text-center text-sm uppercase tracking-widest">Pro</th>
+                        <th class="py-6 px-4 text-center text-sm uppercase tracking-widest">Athlete</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y divide-white/5">
+                    <tr>
+                        <td class="py-6 px-4 text-sm font-semibold">General Access</td>
+                        <td class="py-6 px-4 text-center text-gray-400">Standard</td>
+                        <td class="py-6 px-4 text-center text-gray-400">All Clubs</td>
+                        <td class="py-6 px-4 text-center text-gray-400">All Clubs</td>
+                        <td class="py-6 px-4 text-center text-gray-400">24/7 Private</td>
+                    </tr>
+                    <tr>
+                        <td class="py-6 px-4 text-sm font-semibold">Group Classes</td>
+                        <td class="py-6 px-4 text-center"><span
+                                class="material-symbols-outlined text-gray-700">cancel</span></td>
+                        <td class="py-6 px-4 text-center text-gray-400">4 / month</td>
+                        <td class="py-6 px-4 text-center text-gray-400">Unlimited</td>
+                        <td class="py-6 px-4 text-center text-gray-400">Unlimited</td>
+                    </tr>
+                    <tr>
+                        <td class="py-6 px-4 text-sm font-semibold">Personal Training</td>
+                        <td class="py-6 px-4 text-center"><span
+                                class="material-symbols-outlined text-gray-700">cancel</span></td>
+                        <td class="py-6 px-4 text-center"><span
+                                class="material-symbols-outlined text-gray-700">cancel</span></td>
+                        <td class="py-6 px-4 text-center text-gray-400">2 / month</td>
+                        <td class="py-6 px-4 text-center text-gray-400">Unlimited</td>
+                    </tr>
+                    <tr>
+                        <td class="py-6 px-4 text-sm font-semibold">Nutrition Support</td>
+                        <td class="py-6 px-4 text-center"><span
+                                class="material-symbols-outlined text-gray-700">cancel</span></td>
+                        <td class="py-6 px-4 text-center text-gray-400">Basic Guide</td>
+                        <td class="py-6 px-4 text-center text-gray-400">Custom Plan</td>
+                        <td class="py-6 px-4 text-center text-gray-400">Daily Meals</td>
+                    </tr>
+                    <tr>
+                        <td class="py-6 px-4 text-sm font-semibold">Recovery Zone</td>
+                        <td class="py-6 px-4 text-center"><span
+                                class="material-symbols-outlined text-gray-700">cancel</span></td>
+                        <td class="py-6 px-4 text-center text-primary"><span
+                                class="material-symbols-outlined">check_circle</span></td>
+                        <td class="py-6 px-4 text-center text-primary"><span
+                                class="material-symbols-outlined">check_circle</span></td>
+                        <td class="py-6 px-4 text-center text-primary"><span
+                                class="material-symbols-outlined">check_circle</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 lg:px-20 bg-card-dark/30">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-3xl font-extrabold uppercase italic mb-12 text-center">Frequently Asked Questions</h2>
+            <div class="space-y-4">
+                <div class="bg-charcoal border border-white/5 rounded-xl overflow-hidden">
+                    <button class="w-full p-6 text-left flex justify-between items-center group">
+                        <span class="font-bold">Can I upgrade or downgrade my plan at any time?</span>
+                        <span
+                            class="material-symbols-outlined group-hover:text-primary transition-colors">expand_more</span>
+                    </button>
+                    <div class="px-6 pb-6 text-gray-400 text-sm leading-relaxed">
+                        Yes, you can manage your membership tier directly through the Get Fit mobile app. Upgrades take
+                        effect immediately, while downgrades occur at the end of your current billing cycle.
+                    </div>
+                </div>
+                <div class="bg-charcoal border border-white/5 rounded-xl overflow-hidden">
+                    <button class="w-full p-6 text-left flex justify-between items-center group">
+                        <span class="font-bold">Is there a contract or commitment period?</span>
+                        <span
+                            class="material-symbols-outlined group-hover:text-primary transition-colors">expand_more</span>
+                    </button>
+                    <div class="px-6 pb-6 text-gray-400 text-sm leading-relaxed">
+                        Our monthly plans have no long-term commitment. Yearly plans offer a 20% discount and are billed
+                        annually.
+                    </div>
+                </div>
+                <div class="bg-charcoal border border-white/5 rounded-xl overflow-hidden">
+                    <button class="w-full p-6 text-left flex justify-between items-center group">
+                        <span class="font-bold">Do the personal training sessions expire?</span>
+                        <span
+                            class="material-symbols-outlined group-hover:text-primary transition-colors">expand_more</span>
+                    </button>
+                    <div class="px-6 pb-6 text-gray-400 text-sm leading-relaxed">
+                        Sessions included in Pro plans must be used within the billing month and do not roll over to
+                        ensure consistent progress and trainer availability.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 lg:px-20 text-center relative overflow-hidden">
+        <div class="absolute inset-0 cinematic-glow opacity-30 pointer-events-none"></div>
+        <div class="relative z-10 max-w-2xl mx-auto flex flex-col items-center gap-8">
+            <h2 class="text-4xl font-extrabold uppercase italic leading-tight">Ready to start your transformation?</h2>
+            <p class="text-gray-400">If you're unsure which plan fits your needs, our expert consultants are here to
+                help you design your ideal roadmap.</p>
+            <button
+                class="bg-primary hover:bg-orange-600 px-10 py-5 rounded-lg text-lg font-bold flex items-center gap-3 transition-all">
+                <span>Book a Free Consultation</span>
+                <span class="material-symbols-outlined">calendar_today</span>
+            </button>
+        </div>
+    </section>
+
+    <footer class="py-12 px-6 lg:px-20 border-t border-white/5 bg-background-dark">
+        <div class="max-w-[1280px] mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <a href="../index.html" class="flex items-center gap-2">
+                <div class="size-6 bg-primary rounded flex items-center justify-center">
+                    <span class="material-symbols-outlined text-white text-sm">fitness_center</span>
+                </div>
+                <h2 class="text-lg font-extrabold tracking-tighter uppercase italic">Get Fit</h2>
+            </a>
+            <p class="text-gray-500 text-sm">© 2024 Get Fit Luxury Performance. All rights reserved.</p>
+            <div class="flex gap-6">
+                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                        class="material-symbols-outlined">public</span></a>
+                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                        class="material-symbols-outlined">smart_display</span></a>
+                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                        class="material-symbols-outlined">alternate_email</span></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+
+</html>
