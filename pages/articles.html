@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Insights & Articles | Get Fit Elite Training</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#F97316",
+                        "background-light": "#f7f7f7",
+                        "background-dark": "#0f0f0f",
+                        "card-dark": "#141414",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <link rel="stylesheet" href="../css/styles.css" />
+    <style>
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: rgba(249, 115, 22, 0.5);
+            border-radius: 4px;
+        }
+    </style>
+</head>
+
+<body class="bg-background-dark text-white font-display">
+
+    <nav
+        class="fixed top-0 w-full z-50 glass border-b border-white/5 px-6 lg:px-20 py-4 flex items-center justify-between">
+        <a href="../index.html" class="flex items-center gap-2">
+            <div class="size-8 bg-primary rounded flex items-center justify-center">
+                <span class="material-symbols-outlined text-white text-xl">fitness_center</span>
+            </div>
+            <h2 class="text-xl font-800 tracking-tighter uppercase italic">Get Fit</h2>
+        </a>
+        <div class="hidden md:flex items-center gap-8 desktop-nav">
+            <a class="text-sm font-semibold hover:text-primary transition-colors" href="disciplines.html">Programs</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors" href="coaches.html">Coaches</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors"
+                href="transformation.html">Transformation</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors" href="pricing.html">Pricing</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors" href="articles.html">Articles</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors"
+                href="testimonials.html">Testimonials</a>
+        </div>
+        <div class="flex items-center gap-3">
+            <button
+                class="bg-primary hover:bg-orange-600 px-6 py-2.5 rounded-lg text-sm font-bold tracking-tight transition-all btn-press">
+                Join Now
+            </button>
+            <button class="mobile-menu-btn" aria-label="Open menu">
+                <span class="material-symbols-outlined text-white">menu</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation Overlay -->
+    <div class="mobile-nav-backdrop"></div>
+    <div class="mobile-nav-overlay">
+        <a href="disciplines.html">Programs</a>
+        <a href="coaches.html">Coaches</a>
+        <a href="transformation.html">Transformation</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="articles.html">Articles</a>
+        <a href="testimonials.html">Testimonials</a>
+        <a href="contact.html" class="mt-4 bg-primary text-center rounded-lg">Join Now</a>
+    </div>
+
+    <section class="pt-32 pb-16 px-6 lg:px-20 relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-1/2 h-full opacity-10 pointer-events-none cinematic-glow"></div>
+        <div class="max-w-[1280px] mx-auto grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <span class="text-primary font-bold uppercase tracking-[0.3em] text-xs fade-in-up block mb-2">The
+                    Knowledge Base</span>
+                <h1
+                    class="text-5xl lg:text-7xl font-800 leading-tight tracking-tighter uppercase italic mt-4 mb-6 fade-in-up">
+                    Science of <br /><span class="text-primary">Performance</span>
+                </h1>
+                <p class="text-gray-400 text-lg leading-relaxed max-w-xl fade-in-up">
+                    Decades of athletic research distilled into actionable insights. Explore our archive of training
+                    methodologies, nutritional strategies, and recovery protocols.
+                </p>
+            </div>
+            <div
+                class="relative glass rounded-2xl p-2 border border-white/10 rotate-2 hover:rotate-0 transition-transform duration-500">
+                <div class="relative rounded-xl overflow-hidden aspect-[16/9] group cursor-pointer">
+                    <div class="absolute inset-0 bg-black/30 group-hover:bg-transparent transition-all z-10"></div>
+                    <div
+                        class="absolute bottom-0 left-0 w-full p-8 bg-gradient-to-t from-black via-black/80 to-transparent z-20">
+                        <span
+                            class="bg-primary text-black text-[10px] font-bold px-2 py-1 rounded uppercase tracking-widest mb-3 inline-block">Featured
+                            Analysis</span>
+                        <h3
+                            class="text-2xl font-bold uppercase italic leading-tight group-hover:text-primary transition-colors">
+                            Hypertrophy vs. Strength: The Biological Trade-off</h3>
+                    </div>
+                    <div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-105"
+                        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCrVguGBavC741tTAhgkGLq0Rfv61kC-XfCrs2hYMDGpVIzU-Tw-d7ccS9HgfVgVMyy0TIW5rbBnFpRpYjRvl9d2K2GMBGh3CpH58B6uOZirrK5eUyFSYZ3crjlRtNjmKOIwmCQTD8OWlMuDpvWloKfUdfakiUxHV872AaY6XagNzpLIMyMLKILmAeYxFK1YR7qJLq-QSs6O-vZvYut1o6U9RmNNdevOy2ey85chDAGdAFwHQR8zugFZE2bqHAv8m3HZGIOu6ZUOEw');">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-12 px-6 lg:px-20 border-y border-white/5">
+        <div class="max-w-[1280px] mx-auto flex gap-4 overflow-x-auto pb-4 custom-scrollbar">
+            <button
+                class="bg-primary text-white border border-primary px-6 py-2 rounded-full text-xs font-bold uppercase tracking-widest whitespace-nowrap">Latest</button>
+            <button
+                class="bg-transparent text-gray-400 border border-white/10 hover:border-primary hover:text-white px-6 py-2 rounded-full text-xs font-bold uppercase tracking-widest whitespace-nowrap transition-all">Training</button>
+            <button
+                class="bg-transparent text-gray-400 border border-white/10 hover:border-primary hover:text-white px-6 py-2 rounded-full text-xs font-bold uppercase tracking-widest whitespace-nowrap transition-all">Nutrition</button>
+            <button
+                class="bg-transparent text-gray-400 border border-white/10 hover:border-primary hover:text-white px-6 py-2 rounded-full text-xs font-bold uppercase tracking-widest whitespace-nowrap transition-all">Recovery</button>
+            <button
+                class="bg-transparent text-gray-400 border border-white/10 hover:border-primary hover:text-white px-6 py-2 rounded-full text-xs font-bold uppercase tracking-widest whitespace-nowrap transition-all">Mindset</button>
+            <button
+                class="bg-transparent text-gray-400 border border-white/10 hover:border-primary hover:text-white px-6 py-2 rounded-full text-xs font-bold uppercase tracking-widest whitespace-nowrap transition-all">Lifestyle</button>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 lg:px-20">
+        <div class="max-w-[1280px] mx-auto grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Article Card 1 -->
+            <article class="group cursor-pointer flex flex-col gap-4">
+                <div class="aspect-[4/3] rounded-2xl overflow-hidden border border-white/10 relative">
+                    <div
+                        class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity z-10">
+                    </div>
+                    <div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDSu_BXll1Er43Di4VMadf8An0DimPZKH5IvZjFjtG6RHWkOzCCI0DpEwsSye3M9nivR70RjWc9Gkk1Ua_fRXnUgb320wEMfbUZ2RG0ij2QavGZGrCw_dAnRSaKSKTD6qLdh78juQn-s0nQqZgZfggeYS6kM3XFLo_9qoQV5uUyr88UJof5ZnKzXZGDTfFB_3dtyFD7B9zPat6P-vRlKbMbV1Ao83EL2DUE-78wUXuppRe-pZ7HaNBOTmosHkzZjIEOjTC1IdcsKBg');">
+                    </div>
+                </div>
+                <div>
+                    <div
+                        class="flex items-center gap-3 mb-2 text-[10px] font-bold uppercase tracking-widest text-gray-500">
+                        <span class="text-primary">Training</span>
+                        <span>•</span>
+                        <span>5 Min Read</span>
+                    </div>
+                    <h3 class="text-xl font-bold leading-tight group-hover:text-primary transition-colors">The Myth of
+                        "Toning": Why Heavy Lifting is Essential for Definition</h3>
+                    <p class="text-gray-400 text-sm mt-3 line-clamp-2">Understanding body composition changes requires
+                        looking past marketing buzzwords and focusing on muscle fiber recruitment.</p>
+                </div>
+            </article>
+            <!-- Article Card 2 -->
+            <article class="group cursor-pointer flex flex-col gap-4">
+                <div class="aspect-[4/3] rounded-2xl overflow-hidden border border-white/10 relative">
+                    <div
+                        class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity z-10">
+                    </div>
+                    <div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBpQgIbCphDQW7vvbr0-7tkADpK5pk8w1gFs994Js9Rlh13MSz4JV-Txo4SuU1xbHBBNeva3pJGJtNAyPHNgay_929Ydl4UgvHu9ZmrvZshHFi-qTRI56_XRxNEBfRHgRvxgnfInNAKC-rMXsIGwQD8bisi9_Pdq9ucsBuGG5-5sSwEJekqzf5YGEnm9-h6WidAj3l6zLkurJVX8PEgILmxJu7zGQgOm2THUW7yNJB_l6dYPdUdFVsj-iB2OpYz26clvzijfW7jxD0');">
+                    </div>
+                </div>
+                <div>
+                    <div
+                        class="flex items-center gap-3 mb-2 text-[10px] font-bold uppercase tracking-widest text-gray-500">
+                        <span class="text-primary">Recovery</span>
+                        <span>•</span>
+                        <span>8 Min Read</span>
+                    </div>
+                    <h3 class="text-xl font-bold leading-tight group-hover:text-primary transition-colors">Sleep
+                        Architecture: Optimizing REM for Hormone Balance</h3>
+                    <p class="text-gray-400 text-sm mt-3 line-clamp-2">It's not just about hours in bed. Learn how to
+                        structure your evening routine to maximize growth hormone release.</p>
+                </div>
+            </article>
+            <!-- Article Card 3 -->
+            <article class="group cursor-pointer flex flex-col gap-4">
+                <div class="aspect-[4/3] rounded-2xl overflow-hidden border border-white/10 relative">
+                    <div
+                        class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity z-10">
+                    </div>
+                    <div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDXU4kA7eYsfz8j1zTlHxLCKpNa464I6zfgSSQNe4X6A812WwhdNWuyItR9t6xn1jFKfgk_wroyyNp6sY49auAyOXgzF0fYEB9YQbTc05G26OkCCIQfYI-2k3nucsdPbbywN4sU1IfdKp71YQ5wAfmi4MuFfx5O_8x-BYShJhVrP_1GdPZ1hJReZ4D2PqKSs5IPt07d39aX9Q-M7L9go4siDH_ESOr5PBqVpoEK3s6DjdWc7CRjfZHgt8ZlbxVMK4RcAAE18x2Xn2c');">
+                    </div>
+                </div>
+                <div>
+                    <div
+                        class="flex items-center gap-3 mb-2 text-[10px] font-bold uppercase tracking-widest text-gray-500">
+                        <span class="text-primary">Nutrition</span>
+                        <span>•</span>
+                        <span>6 Min Read</span>
+                    </div>
+                    <h3 class="text-xl font-bold leading-tight group-hover:text-primary transition-colors">Nutrient
+                        Timing: Pre vs. Post Workout Protocols</h3>
+                    <p class="text-gray-400 text-sm mt-3 line-clamp-2">Should you fast before cardio? Is the anabolic
+                        window real? We look at the latest clinical studies.</p>
+                </div>
+            </article>
+            <!-- Article Card 4 -->
+            <article class="group cursor-pointer flex flex-col gap-4">
+                <div class="aspect-[4/3] rounded-2xl overflow-hidden border border-white/10 relative">
+                    <div
+                        class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity z-10">
+                    </div>
+                    <div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDza4fgWPJXGfCsTa2U6PM-JOtk1pXu-6mh43g-FDY7uHVXYJbJ_dNCrX72UlwMfCMm64_jEle1qVC1f4zz4OrJcHWxlJ7uPmGCYpzhS1s3VVCfdKXkkqCnP0Y0FPmQyQ8c1Z-B14Hgek8Loz_uR6Z5IUdmf7i6566nyLl3De4iw9Oh7iFD77TddYgrAxOWavMrj4kWkNc9Z4sJYHSus5HZY2vvGy9_9jTjMj46e5rEvpD8u0CVQR8cU32r1h5uEQfCzYZhOg11_mM');">
+                    </div>
+                </div>
+                <div>
+                    <div
+                        class="flex items-center gap-3 mb-2 text-[10px] font-bold uppercase tracking-widest text-gray-500">
+                        <span class="text-primary">Mindset</span>
+                        <span>•</span>
+                        <span>4 Min Read</span>
+                    </div>
+                    <h3 class="text-xl font-bold leading-tight group-hover:text-primary transition-colors">The
+                        Psychology of Consistency</h3>
+                    <p class="text-gray-400 text-sm mt-3 line-clamp-2">Why motivation fails and how building rigid
+                        behavioral systems is the key to long-term success.</p>
+                </div>
+            </article>
+            <!-- Article Card 5 -->
+            <article class="group cursor-pointer flex flex-col gap-4">
+                <div class="aspect-[4/3] rounded-2xl overflow-hidden border border-white/10 relative">
+                    <div
+                        class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity z-10">
+                    </div>
+                    <div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBqHTwS2JDKlmHC5R_7RUyff0GEs8Uq1BUf5D28dqw-ktd6d5HlxK9oftqDS6Y1lh0SHMz21TtYhCcdpbOxfniSgy_Qm5zD9JJnUC1TtZYeiMo8qqDRhDvaKkkZuWq5IbNbh_V1bpS1gWv8WIUOz0kUgvUYhYHpEDJsJrOIB_lbDgAaUwqtp3pBtnUgNPY0j7ghVoDrerXQ8zRUAxOZ6sngWhEYyBy4l1agYBPQe3fJSc3zGvGXOEDRJKujKZb8OEXxl6xAxvLLWxw');">
+                    </div>
+                </div>
+                <div>
+                    <div
+                        class="flex items-center gap-3 mb-2 text-[10px] font-bold uppercase tracking-widest text-gray-500">
+                        <span class="text-primary">Lifestyle</span>
+                        <span>•</span>
+                        <span>10 Min Read</span>
+                    </div>
+                    <h3 class="text-xl font-bold leading-tight group-hover:text-primary transition-colors">Executive
+                        Fitness: Managing Cortisol in High-Stakes Careers</h3>
+                    <p class="text-gray-400 text-sm mt-3 line-clamp-2">Stress isn't just mental; it's physiological.
+                        Here is the protocol for maintaining anabolic states during crunch time.</p>
+                </div>
+            </article>
+            <!-- Article Card 6 -->
+            <article class="group cursor-pointer flex flex-col gap-4">
+                <div class="aspect-[4/3] rounded-2xl overflow-hidden border border-white/10 relative">
+                    <div
+                        class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity z-10">
+                    </div>
+                    <div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBGOXpD5T53D3IaTruZ6cGh-mL8-YnFHzOCFfMgzcBgY-nqm9r0_drNX5wGGAxrsw78SxwedV1kkl9_ds7WmLZ1e_NtL3-KU_szcGYeqeNvJEG2adr62VH5jCgHYRroCwOifHrXvLfCaQxg_-ylIPXAxfORPVaMnuETva0kZKR5uy-9MFvQEIMxUgNaugzgNgC0Hsbo0joh3xVmyx4OEzvLO7BOphdxZWPaCrQl0OunaGJh7zHexaTt-GV7PsBVZE_lpZD66KQocfM');">
+                    </div>
+                </div>
+                <div>
+                    <div
+                        class="flex items-center gap-3 mb-2 text-[10px] font-bold uppercase tracking-widest text-gray-500">
+                        <span class="text-primary">Training</span>
+                        <span>•</span>
+                        <span>7 Min Read</span>
+                    </div>
+                    <h3 class="text-xl font-bold leading-tight group-hover:text-primary transition-colors">Functional
+                        Hypertrophy: Looking Strong vs. Being Strong</h3>
+                    <p class="text-gray-400 text-sm mt-3 line-clamp-2">How to bridge the gap between aesthetics and
+                        athletic performance without sacrificing either.</p>
+                </div>
+            </article>
+        </div>
+        <div class="mt-16 text-center">
+            <button
+                class="bg-transparent border border-white/10 hover:bg-white/5 hover:border-white/20 px-8 py-4 rounded-lg font-bold uppercase tracking-widest text-sm transition-all">Load
+                More Articles</button>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 lg:px-20 bg-background-dark/50">
+        <div
+            class="max-w-[1280px] mx-auto glass rounded-2xl p-12 flex flex-col md:flex-row items-center justify-between gap-10 overflow-hidden relative">
+            <div class="absolute inset-0 bg-gradient-to-r from-primary/10 to-transparent pointer-events-none"></div>
+            <div class="z-10 flex flex-col gap-2 text-center md:text-left">
+                <h3 class="text-3xl font-800 uppercase italic tracking-tighter">Stay Ahead of the Curve</h3>
+                <p class="text-gray-400">Receive weekly elite performance insights and exclusive case studies.</p>
+            </div>
+            <div class="z-10 w-full md:max-w-md flex flex-col sm:flex-row gap-3">
+                <input
+                    class="flex-1 bg-white/5 border border-white/10 rounded-lg px-6 py-4 focus:outline-none focus:border-primary transition-all text-white"
+                    placeholder="Enter your email" type="email" />
+                <button
+                    class="bg-primary hover:bg-orange-600 px-8 py-4 rounded-lg font-bold uppercase tracking-widest text-sm transition-all whitespace-nowrap">Subscribe</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 px-6 lg:px-20 border-t border-white/5 bg-background-dark">
+        <div class="max-w-[1280px] mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <a href="../index.html" class="flex items-center gap-2">
+                <div class="size-6 bg-primary rounded flex items-center justify-center">
+                    <span class="material-symbols-outlined text-white text-sm">fitness_center</span>
+                </div>
+                <h2 class="text-lg font-800 tracking-tighter uppercase italic">Get Fit</h2>
+            </a>
+            <p class="text-gray-500 text-sm">© 2024 Get Fit Luxury Performance. All rights reserved.</p>
+            <div class="flex gap-6">
+                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                        class="material-symbols-outlined">public</span></a>
+                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                        class="material-symbols-outlined">smart_display</span></a>
+                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                        class="material-symbols-outlined">alternate_email</span></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+
+</html>

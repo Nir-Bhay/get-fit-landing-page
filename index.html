@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Get Fit | Elite Training</title>
+    <meta name="description"
+        content="Experience elite training with our high-impact luxury programs designed for your peak performance. No excuses, just results." />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#F97316",
+                        "background-light": "#f7f7f7",
+                        "background-dark": "#0f0f0f",
+                        "card-dark": "#141414",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"],
+                        "serif": ["Playfair Display", "serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-white font-display">
+
+    <!-- Sticky Navigation -->
+    <nav
+        class="fixed top-0 w-full z-50 glass border-b border-white/5 px-6 lg:px-20 py-4 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+            <div class="size-8 bg-primary rounded flex items-center justify-center">
+                <span class="material-symbols-outlined text-white text-xl">fitness_center</span>
+            </div>
+            <h2 class="text-xl font-800 tracking-tighter uppercase italic">Get Fit</h2>
+        </div>
+        <div class="hidden md:flex items-center gap-8 desktop-nav">
+            <a class="text-sm font-semibold hover:text-primary transition-colors"
+                href="pages/disciplines.html">Programs</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors" href="pages/coaches.html">Coaches</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors"
+                href="pages/transformation.html">Transformation</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors" href="pages/pricing.html">Pricing</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors"
+                href="pages/articles.html">Articles</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors"
+                href="pages/testimonials.html">Testimonials</a>
+        </div>
+        <div class="flex items-center gap-3">
+            <button onclick="window.location.href='pages/contact.html'"
+                class="bg-primary hover:bg-orange-600 px-6 py-2.5 rounded-lg text-sm font-bold tracking-tight transition-all btn-press">
+                Join Now
+            </button>
+            <button class="mobile-menu-btn" aria-label="Open menu">
+                <span class="material-symbols-outlined text-white">menu</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation Overlay -->
+    <div class="mobile-nav-backdrop"></div>
+    <div class="mobile-nav-overlay">
+        <a href="pages/disciplines.html">Programs</a>
+        <a href="pages/coaches.html">Coaches</a>
+        <a href="pages/transformation.html">Transformation</a>
+        <a href="pages/pricing.html">Pricing</a>
+        <a href="pages/articles.html">Articles</a>
+        <a href="pages/testimonials.html">Testimonials</a>
+        <a href="pages/contact.html" class="mt-4 bg-primary text-center rounded-lg">Join Now</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative min-h-screen flex items-center px-6 lg:px-20 pt-20 overflow-hidden">
+        <div class="absolute top-0 right-0 w-1/2 h-full opacity-20 pointer-events-none cinematic-glow"></div>
+        <div class="max-w-[1280px] mx-auto grid lg:grid-cols-2 gap-12 items-center">
+            <div class="z-10 flex flex-col gap-8">
+                <h1 class="text-5xl lg:text-7xl font-800 leading-[1.1] tracking-tighter uppercase italic fade-in-up">
+                    Helps For Your <br /><span class="text-primary">Ideal Body</span> Fitness
+                </h1>
+                <p class="text-gray-400 text-lg max-w-lg leading-relaxed fade-in-up">
+                    Experience elite training with our high-impact luxury programs designed for your peak performance.
+                    No excuses, just results.
+                </p>
+                <div class="flex flex-wrap gap-4 fade-in-up">
+                    <button onclick="window.location.href='pages/pricing.html'"
+                        class="bg-primary hover:bg-orange-600 px-8 py-4 rounded-lg text-base font-bold flex items-center gap-2 transition-all">
+                        <span>Start Training</span>
+                        <span class="material-symbols-outlined text-xl">arrow_forward</span>
+                    </button>
+                    <button
+                        class="bg-white/5 hover:bg-white/10 border border-white/10 px-8 py-4 rounded-lg text-base font-bold flex items-center gap-2 transition-all">
+                        <span class="material-symbols-outlined text-xl">play_circle</span>
+                        <span>Watch Demo</span>
+                    </button>
+                </div>
+            </div>
+            <div class="relative hidden lg:block">
+                <div
+                    class="w-full aspect-[4/5] rounded-xl overflow-hidden grayscale contrast-125 border border-white/10">
+                    <div class="w-full h-full bg-center bg-cover"
+                        data-alt="Powerful muscular athlete in dramatic gym lighting"
+                        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDSu_BXll1Er43Di4VMadf8An0DimPZKH5IvZjFjtG6RHWkOzCCI0DpEwsSye3M9nivR70RjWc9Gkk1Ua_fRXnUgb320wEMfbUZ2RG0ij2QavGZGrCw_dAnRSaKSKTD6qLdh78juQn-s0nQqZgZfggeYS6kM3XFLo_9qoQV5uUyr88UJof5ZnKzXZGDTfFB_3dtyFD7B9zPat6P-vRlKbMbV1Ao83EL2DUE-78wUXuppRe-pZ7HaNBOTmosHkzZjIEOjTC1IdcsKBg');">
+                    </div>
+                </div>
+                <div class="absolute -bottom-6 -left-6 glass p-6 rounded-xl flex items-center gap-4">
+                    <div class="size-12 rounded-full bg-primary/20 flex items-center justify-center text-primary">
+                        <span class="material-symbols-outlined">trending_up</span>
+                    </div>
+                    <div>
+                        <p class="text-2xl font-bold">15k+</p>
+                        <p class="text-xs text-gray-400 uppercase tracking-widest">Active Members</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Program Categories -->
+    <section id="programs" class="py-24 px-6 lg:px-20 bg-background-dark relative">
+        <div class="max-w-[1280px] mx-auto">
+            <div class="flex justify-between items-end mb-12">
+                <div>
+                    <span class="text-primary font-bold uppercase tracking-[0.3em] text-xs">Our Disciplines</span>
+                    <h2 class="text-3xl font-800 uppercase italic mt-2">Program Categories</h2>
+                </div>
+                <div class="hidden md:flex gap-2">
+                    <button
+                        class="size-10 rounded border border-white/10 flex items-center justify-center hover:bg-primary transition-colors">
+                        <span class="material-symbols-outlined">chevron_left</span>
+                    </button>
+                    <button
+                        class="size-10 rounded border border-white/10 flex items-center justify-center hover:bg-primary transition-colors">
+                        <span class="material-symbols-outlined">chevron_right</span>
+                    </button>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Category Card - Strength -->
+                <div
+                    class="group relative flex flex-col gap-4 p-6 glass rounded-xl hover:border-primary/50 transition-all cursor-pointer card-hover hover-glow fade-in-up stagger-1">
+                    <div
+                        class="w-full aspect-square rounded-lg overflow-hidden grayscale group-hover:grayscale-0 transition-all duration-500">
+                        <div class="w-full h-full bg-center bg-cover" data-alt="Dumbbells and weights in luxury gym"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCrVguGBavC741tTAhgkGLq0Rfv61kC-XfCrs2hYMDGpVIzU-Tw-d7ccS9HgfVgVMyy0TIW5rbBnFpRpYjRvl9d2K2GMBGh3CpH58B6uOZirrK5eUyFSYZ3crjlRtNjmKOIwmCQTD8OWlMuDpvWloKfUdfakiUxHV872AaY6XagNzpLIMyMLKILmAeYxFK1YR7qJLq-QSs6O-vZvYut1o6U9RmNNdevOy2ey85chDAGdAFwHQR8zugFZE2bqHAv8m3HZGIOu6ZUOEw');">
+                        </div>
+                    </div>
+                    <div>
+                        <p class="text-xl font-bold">Strength</p>
+                        <p class="text-gray-400 text-sm mt-1">Build raw power with elite powerlifting techniques.</p>
+                    </div>
+                </div>
+                <!-- Highlighted Category - Cardio Strength -->
+                <div onclick="window.location.href='pages/cardio.html'"
+                    class="group relative flex flex-col gap-4 p-6 glass border-primary/40 bg-primary/5 rounded-xl hover:border-primary transition-all cursor-pointer card-hover hover-glow fade-in-up stagger-2">
+                    <div
+                        class="absolute -top-3 -right-3 bg-primary text-[10px] font-black px-2 py-1 uppercase rounded-sm">
+                        Popular</div>
+                    <div
+                        class="w-full aspect-square rounded-lg overflow-hidden group-hover:scale-105 transition-all duration-500">
+                        <div class="w-full h-full bg-center bg-cover" data-alt="High intensity cardio workout"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDza4fgWPJXGfCsTa2U6PM-JOtk1pXu-6mh43g-FDY7uHVXYJbJ_dNCrX72UlwMfCMm64_jEle1qVC1f4zz4OrJcHWxlJ7uPmGCYpzhS1s3VVCfdKXkkqCnP0Y0FPmQyQ8c1Z-B14Hgek8Loz_uR6Z5IUdmf7i6566nyLl3De4iw9Oh7iFD77TddYgrAxOWavMrj4kWkNc9Z4sJYHSus5HZY2vvGy9_9jTjMj46e5rEvpD8u0CVQR8cU32r1h5uEQfCzYZhOg11_mM');">
+                        </div>
+                    </div>
+                    <div>
+                        <p class="text-xl font-bold text-primary">Cardio Strength</p>
+                        <p class="text-gray-400 text-sm mt-1">High intensity elite cardio for explosive movement.</p>
+                    </div>
+                </div>
+                <!-- Category Card - Fat Lose -->
+                <div
+                    class="group relative flex flex-col gap-4 p-6 glass rounded-xl hover:border-primary/50 transition-all cursor-pointer card-hover hover-glow fade-in-up stagger-3">
+                    <div
+                        class="w-full aspect-square rounded-lg overflow-hidden grayscale group-hover:grayscale-0 transition-all duration-500">
+                        <div class="w-full h-full bg-center bg-cover" data-alt="Fit person running outdoors"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDpkaFvawSRblSNkqr6Xb5-TC8JcyJd9F9tLeV85Vubx0qWCNVAbIIaplCXG3GkXp2pmLn39KjppZSkyGk3rNPTyx1Np3uNFK3w3Zye7VP3hjl1cucK2tFbnLXhyMbfICpggwAL84Crsfq3AxTdzOzvlEDot0cXuNie1MdXTOL5dlzCKNTjKkCWc_SdWLStjlGNtBZA38K7GGRRDNxOHhAL32o3A3OO71gtdXoo8cKlpVAtBrg_jHoSUbNYtXpPjsjkgCYpyXmLBOg');">
+                        </div>
+                    </div>
+                    <div>
+                        <p class="text-xl font-bold">Fat Lose</p>
+                        <p class="text-gray-400 text-sm mt-1">Shred body fat with personalized caloric plans.</p>
+                    </div>
+                </div>
+                <!-- Category Card - Muscle Gain -->
+                <div
+                    class="group relative flex flex-col gap-4 p-6 glass rounded-xl hover:border-primary/50 transition-all cursor-pointer card-hover hover-glow fade-in-up stagger-4">
+                    <div
+                        class="w-full aspect-square rounded-lg overflow-hidden grayscale group-hover:grayscale-0 transition-all duration-500">
+                        <div class="w-full h-full bg-center bg-cover" data-alt="Bodybuilder flex in gym"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBpQgIbCphDQW7vvbr0-7tkADpK5pk8w1gFs994Js9Rlh13MSz4JV-Txo4SuU1xbHBBNeva3pJGJtNAyPHNgay_929Ydl4UgvHu9ZmrvZshHFi-qTRI56_XRxNEBfRHgRvxgnfInNAKC-rMXsIGwQD8bisi9_Pdq9ucsBuGG5-5sSwEJekqzf5YGEnm9-h6WidAj3l6zLkurJVX8PEgILmxJu7zGQgOm2THUW7yNJB_l6dYPdUdFVsj-iB2OpYz26clvzijfW7jxD0');">
+                        </div>
+                    </div>
+                    <div>
+                        <p class="text-xl font-bold">Muscle Gain</p>
+                        <p class="text-gray-400 text-sm mt-1">Maximum hypertrophy through progressive overload.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Transformation Section -->
+    <section id="transformation" class="py-24 px-6 lg:px-20 bg-background-dark">
+        <div class="max-w-[1280px] mx-auto grid lg:grid-cols-2 gap-20 items-center">
+            <div class="grid grid-cols-2 gap-4">
+                <div class="space-y-4 pt-12">
+                    <div class="aspect-[4/5] rounded-xl overflow-hidden border border-white/10">
+                        <div class="w-full h-full bg-center bg-cover" data-alt="Fitness transformation before image"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCmZCHV-mvOqYejOf9T-wxuoNEbfoyduLh7Ds0qYHz0TcMPCjIfpo1o37Hk7ToyKdBDfGZKxnCbZbrPjk2xkBuwIuXNGehbzXfG0WlA7v7Uh_-IEcM1Dw8e9U4AXz3tUb_RkA1RN6pEXbVMwp0PDFMf9VqPNmyTpsoHHIOISzsWdMTxweaVXnWGAQBpgS3eQ-Am37HNSZQwg4QrpZJwIkmvMrlbQ7DNMHcF-AN4NpTnZZBNuYYAOdxGr38qncK-kBw8BYj59AmLSwI');">
+                        </div>
+                    </div>
+                    <div class="aspect-square rounded-xl overflow-hidden border border-white/10">
+                        <div class="w-full h-full bg-center bg-cover" data-alt="Fitness transformation after image"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBqHTwS2JDKlmHC5R_7RUyff0GEs8Uq1BUf5D28dqw-ktd6d5HlxK9oftqDS6Y1lh0SHMz21TtYhCcdpbOxfniSgy_Qm5zD9JJnUC1TtZYeiMo8qqDRhDvaKkkZuWq5IbNbh_V1bpS1gWv8WIUOz0kUgvUYhYHpEDJsJrOIB_lbDgAaUwqtp3pBtnUgNPY0j7ghVoDrerXQ8zRUAxOZ6sngWhEYyBy4l1agYBPQe3fJSc3zGvGXOEDRJKujKZb8OEXxl6xAxvLLWxw');">
+                        </div>
+                    </div>
+                </div>
+                <div class="space-y-4">
+                    <div class="aspect-square rounded-xl overflow-hidden border border-white/10">
+                        <div class="w-full h-full bg-center bg-cover" data-alt="Close up of abs training"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBGOXpD5T53D3IaTruZ6cGh-mL8-YnFHzOCFfMgzcBgY-nqm9r0_drNX5wGGAxrsw78SxwedV1kkl9_ds7WmLZ1e_NtL3-KU_szcGYeqeNvJEG2adr62VH5jCgHYRroCwOifHrXvLfCaQxg_-ylIPXAxfORPVaMnuETva0kZKR5uy-9MFvQEIMxUgNaugzgNgC0Hsbo0joh3xVmyx4OEzvLO7BOphdxZWPaCrQl0OunaGJh7zHexaTt-GV7PsBVZE_lpZD66KQocfM');">
+                        </div>
+                    </div>
+                    <div class="aspect-[4/5] rounded-xl overflow-hidden border border-white/10">
+                        <div class="w-full h-full bg-center bg-cover" data-alt="Athlete training with ropes"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDXU4kA7eYsfz8j1zTlHxLCKpNa464I6zfgSSQNe4X6A812WwhdNWuyItR9t6xn1jFKfgk_wroyyNp6sY49auAyOXgzF0fYEB9YQbTc05G26OkCCIQfYI-2k3nucsdPbbywN4sU1IfdKp71YQ5wAfmi4MuFfx5O_8x-BYShJhVrP_1GdPZ1hJReZ4D2PqKSs5IPt07d39aX9Q-M7L9go4siDH_ESOr5PBqVpoEK3s6DjdWc7CRjfZHgt8ZlbxVMK4RcAAE18x2Xn2c');">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="flex flex-col gap-8">
+                <div class="flex flex-col gap-4">
+                    <span class="text-primary font-bold uppercase tracking-[0.3em] text-xs">Real Results</span>
+                    <h2 class="text-4xl lg:text-5xl font-800 uppercase italic leading-tight">Transformation Results</h2>
+                    <p class="text-gray-400 leading-relaxed">Our results speak for themselves. Join the elite who have
+                        transformed their lives through disciplined training and expert nutrition strategy.</p>
+                </div>
+                <div class="space-y-6">
+                    <div class="flex gap-4 items-start">
+                        <div class="size-10 rounded bg-primary/10 flex items-center justify-center shrink-0">
+                            <span class="material-symbols-outlined text-primary">groups</span>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold">Expert Coaches</h4>
+                            <p class="text-gray-400 text-sm">Train with world-class athletes and Olympians.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 items-start">
+                        <div class="size-10 rounded bg-primary/10 flex items-center justify-center shrink-0">
+                            <span class="material-symbols-outlined text-primary">construction</span>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold">Modern Equipment</h4>
+                            <p class="text-gray-400 text-sm">Access to premium luxury facilities and smart tracking.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 items-start">
+                        <div class="size-10 rounded bg-primary/10 flex items-center justify-center shrink-0">
+                            <span class="material-symbols-outlined text-primary">event_available</span>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold">Flexible Schedule</h4>
+                            <p class="text-gray-400 text-sm">Workouts that fit your busy professional life.</p>
+                        </div>
+                    </div>
+                </div>
+                <button onclick="window.location.href='pages/transformation.html'"
+                    class="w-fit border-b-2 border-primary pb-1 font-bold text-sm tracking-widest uppercase hover:text-primary transition-colors">View
+                    All Stories</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-24 px-6 lg:px-20 relative">
+        <div class="absolute inset-0 cinematic-glow opacity-30"></div>
+        <div class="max-w-[1280px] mx-auto text-center mb-16 relative">
+            <span class="text-primary font-bold uppercase tracking-[0.3em] text-xs">Investment Plans</span>
+            <h2 class="text-4xl font-800 uppercase italic mt-4">Pricing Packages</h2>
+        </div>
+        <div class="max-w-[1280px] mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 relative">
+            <!-- Basic -->
+            <div class="glass p-8 rounded-xl flex flex-col gap-8 hover:scale-[1.02] transition-transform">
+                <div>
+                    <h3 class="text-xl font-bold uppercase italic tracking-wider">Basic</h3>
+                    <div class="mt-4 flex items-baseline gap-1">
+                        <span class="text-4xl font-800">$49</span>
+                        <span class="text-gray-400 text-sm">/mo</span>
+                    </div>
+                </div>
+                <ul class="flex flex-col gap-4 text-sm text-gray-300 flex-grow">
+                    <li class="flex gap-2 items-center"><span
+                            class="material-symbols-outlined text-xs text-primary">check_circle</span> Essential Access
+                    </li>
+                    <li class="flex gap-2 items-center"><span
+                            class="material-symbols-outlined text-xs text-primary">check_circle</span> All Equipment
+                    </li>
+                    <li class="flex gap-2 items-center"><span
+                            class="material-symbols-outlined text-xs text-primary">check_circle</span> App Support</li>
+                    <li class="flex gap-2 items-center text-gray-600"><span
+                            class="material-symbols-outlined text-xs">cancel</span> Nutrition Plan</li>
+                </ul>
+                <button onclick="window.location.href='pages/contact.html'"
+                    class="w-full py-3 border border-white/20 rounded font-bold hover:bg-white/5 transition-colors">Choose
+                    Basic</button>
+            </div>
+            <!-- Mid / Best Offer -->
+            <div
+                class="glass border-primary/50 bg-primary/5 p-8 rounded-xl flex flex-col gap-8 scale-105 shadow-[0_0_40px_rgba(249,115,22,0.15)] relative">
+                <div
+                    class="absolute -top-4 left-1/2 -translate-x-1/2 bg-primary px-4 py-1 rounded-full text-[10px] font-black uppercase tracking-widest">
+                    Best Offer</div>
+                <div>
+                    <h3 class="text-xl font-bold uppercase italic tracking-wider text-primary">Mid Package</h3>
+                    <div class="mt-4 flex items-baseline gap-1">
+                        <span class="text-4xl font-800">$89</span>
+                        <span class="text-gray-400 text-sm">/mo</span>
+                    </div>
+                </div>
+                <ul class="flex flex-col gap-4 text-sm text-gray-300 flex-grow">
+                    <li class="flex gap-2 items-center"><span
+                            class="material-symbols-outlined text-xs text-primary">check_circle</span> Full Gym Access
+                    </li>
+                    <li class="flex gap-2 items-center"><span
+                            class="material-symbols-outlined text-xs text-primary">check_circle</span> Nutrition
+                        Strategy</li>
+                    <li class="flex gap-2 items-center"><span
+                            class="material-symbols-outlined text-xs text-primary">check_circle</span> Weekly Check-ins
+                    </li>
+                    <li class="flex gap-2 items-center"><span
+                            class="material-symbols-outlined text-xs text-primary">check_circle</span> 2 Bonus Classes
+                    </li>
+                </ul>
+                <button onclick="window.location.href='pages/contact.html'"
+                    class="w-full py-3 bg-primary rounded font-bold hover:bg-orange-600 transition-colors">Start
+                    Training</button>
+            </div>
+            <!-- Pro -->
+            <div class="glass p-8 rounded-xl flex flex-col gap-8 hover:scale-[1.02] transition-transform">
+                <div>
+                    <h3 class="text-xl font-bold uppercase italic tracking-wider">Pro</h3>
+                    <div class="mt-4 flex items-baseline gap-1">
+                        <span class="text-4xl font-800">$149</span>
+                        <span class="text-gray-400 text-sm">/mo</span>
+                    </div>
+                </div>
+                <ul class="flex flex-col gap-4 text-sm text-gray-300 flex-grow">
+                    <li class="flex gap-2 items-center"><span
+                            class="material-symbols-outlined text-xs text-primary">check_circle</span> 1-on-1 Coaching
+                    </li>
+                    <li class="flex gap-2 items-center"><span
+                            class="material-symbols-outlined text-xs text-primary">check_circle</span> Custom Diet Plan
+                    </li>
+                    <li class="flex gap-2 items-center"><span
+                            class="material-symbols-outlined text-xs text-primary">check_circle</span> 24/7 Support</li>
+                    <li class="flex gap-2 items-center"><span
+                            class="material-symbols-outlined text-xs text-primary">check_circle</span> Physio Access
+                    </li>
+                </ul>
+                <button onclick="window.location.href='pages/contact.html'"
+                    class="w-full py-3 border border-white/20 rounded font-bold hover:bg-white/5 transition-colors">Go
+                    Pro</button>
+            </div>
+            <!-- Athlete -->
+            <div class="glass p-8 rounded-xl flex flex-col gap-8 hover:scale-[1.02] transition-transform">
+                <div>
+                    <h3 class="text-xl font-bold uppercase italic tracking-wider">Athlete</h3>
+                    <div class="mt-4 flex items-baseline gap-1">
+                        <span class="text-4xl font-800">$299</span>
+                        <span class="text-gray-400 text-sm">/mo</span>
+                    </div>
+                </div>
+                <ul class="flex flex-col gap-4 text-sm text-gray-300 flex-grow">
+                    <li class="flex gap-2 items-center"><span
+                            class="material-symbols-outlined text-xs text-primary">check_circle</span> Elite
+                        Bio-tracking</li>
+                    <li class="flex gap-2 items-center"><span
+                            class="material-symbols-outlined text-xs text-primary">check_circle</span> Daily Chef Meals
+                    </li>
+                    <li class="flex gap-2 items-center"><span
+                            class="material-symbols-outlined text-xs text-primary">check_circle</span> Supplement Pack
+                    </li>
+                    <li class="flex gap-2 items-center"><span
+                            class="material-symbols-outlined text-xs text-primary">check_circle</span> VIP Recovery</li>
+                </ul>
+                <button onclick="window.location.href='pages/contact.html'"
+                    class="w-full py-3 border border-white/20 rounded font-bold hover:bg-white/5 transition-colors">Elite
+                    Status</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial Section -->
+    <section id="testimonials" class="py-24 px-6 lg:px-20 bg-background-dark">
+        <div class="max-w-[800px] mx-auto text-center">
+            <div class="flex flex-col items-center gap-8 glass p-12 rounded-2xl relative overflow-hidden">
+                <div class="absolute -top-10 -left-10 text-9xl text-primary/10 select-none">"</div>
+                <div class="flex gap-1 text-primary">
+                    <span class="material-symbols-outlined fill-1">star</span>
+                    <span class="material-symbols-outlined fill-1">star</span>
+                    <span class="material-symbols-outlined fill-1">star</span>
+                    <span class="material-symbols-outlined fill-1">star</span>
+                    <span class="material-symbols-outlined fill-1">star</span>
+                </div>
+                <p class="text-2xl italic font-light leading-relaxed">
+                    "Get Fit completely revolutionized my perspective on high-performance training. The coaches here
+                    don't just teach you how to lift; they teach you how to master your own biology."
+                </p>
+                <div class="flex flex-col items-center gap-2">
+                    <div class="size-16 rounded-full border-2 border-primary p-1">
+                        <div class="w-full h-full rounded-full bg-center bg-cover"
+                            data-alt="Portrait of a successful athlete client"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCphy1-68-FG9xysSNMSKPi0QBRZ4wzuzJxQ6cwialrOYTh0pawLF-Nf624a5Qqzu2QNb45BfXn8Bs4umu1A_iv91AsvmQ1MuraoUBvqXy4hdGOVSVdHKjc4n1rEoQ1fCSmLa9Qhq3CdQIfVi6DspfoLSEODtAkLyyT98UtR7W8Cbof5A4GOhrwyPcnOvX1Iqd1Tc2zbgEyWhvg1fJmZ0oWRPxISfztcMxc9klOoGtRtNHvGdGjKfx57L2r_e7tWG5NgZmTC45ntyE');">
+                        </div>
+                    </div>
+                    <div>
+                        <p class="font-bold text-lg uppercase tracking-wider italic">Marcus Thorne</p>
+                        <p class="text-primary text-xs font-bold uppercase tracking-widest">Executive Athlete</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Subscription Banner -->
+    <section class="py-20 px-6 lg:px-20">
+        <div
+            class="max-w-[1280px] mx-auto glass rounded-2xl p-12 flex flex-col md:flex-row items-center justify-between gap-10 overflow-hidden relative">
+            <div class="absolute inset-0 bg-gradient-to-r from-primary/10 to-transparent pointer-events-none"></div>
+            <div class="z-10 flex flex-col gap-2">
+                <h3 class="text-3xl font-800 uppercase italic">Newsletter</h3>
+                <p class="text-gray-400">Get elite training tips and exclusive offers directly in your inbox.</p>
+            </div>
+            <div class="z-10 w-full md:max-w-md flex flex-col sm:flex-row gap-3">
+                <input
+                    class="flex-1 bg-white/5 border border-white/10 rounded-lg px-6 py-4 focus:outline-none focus:border-primary transition-all"
+                    placeholder="Email Address" type="email" />
+                <button
+                    class="bg-primary hover:bg-orange-600 px-8 py-4 rounded-lg font-bold uppercase tracking-widest text-sm transition-all">Subscribe</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-6 lg:px-20 border-t border-white/5">
+        <div class="max-w-[1280px] mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="flex items-center gap-2">
+                <div class="size-6 bg-primary rounded flex items-center justify-center">
+                    <span class="material-symbols-outlined text-white text-sm">fitness_center</span>
+                </div>
+                <h2 class="text-lg font-800 tracking-tighter uppercase italic">Get Fit</h2>
+            </div>
+            <p class="text-gray-500 text-sm">© 2024 Get Fit Luxury Performance. All rights reserved.</p>
+            <div class="flex gap-6">
+                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                        class="material-symbols-outlined">public</span></a>
+                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                        class="material-symbols-outlined">smart_display</span></a>
+                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                        class="material-symbols-outlined">alternate_email</span></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

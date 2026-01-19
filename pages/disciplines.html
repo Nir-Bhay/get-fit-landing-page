@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Get Fit | Elite Training Programs</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#F97316",
+                        "background-light": "#f7f7f7",
+                        "background-dark": "#0f0f0f",
+                        "card-dark": "#141414",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <link rel="stylesheet" href="../css/styles.css" />
+    <style>
+        .hero-overlay {
+            background: linear-gradient(to bottom, rgba(15, 15, 15, 0.4), rgba(15, 15, 15, 1));
+        }
+    </style>
+</head>
+
+<body class="bg-background-dark text-white font-display">
+
+    <nav
+        class="fixed top-0 w-full z-50 glass border-b border-white/5 px-6 lg:px-20 py-4 flex items-center justify-between">
+        <a href="../index.html" class="flex items-center gap-2">
+            <div class="size-8 bg-primary rounded flex items-center justify-center">
+                <span class="material-symbols-outlined text-white text-xl">fitness_center</span>
+            </div>
+            <h2 class="text-xl font-800 tracking-tighter uppercase italic">Get Fit</h2>
+        </a>
+        <div class="hidden md:flex items-center gap-8 desktop-nav">
+            <a class="text-sm font-semibold hover:text-primary transition-colors" href="disciplines.html">Programs</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors" href="coaches.html">Coaches</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors"
+                href="transformation.html">Transformation</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors" href="pricing.html">Pricing</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors" href="articles.html">Articles</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors"
+                href="testimonials.html">Testimonials</a>
+        </div>
+        <div class="flex items-center gap-3">
+            <button
+                class="bg-primary hover:bg-orange-600 px-6 py-2.5 rounded-lg text-sm font-bold tracking-tight transition-all btn-press">
+                Join Now
+            </button>
+            <button class="mobile-menu-btn" aria-label="Open menu">
+                <span class="material-symbols-outlined text-white">menu</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation Overlay -->
+    <div class="mobile-nav-backdrop"></div>
+    <div class="mobile-nav-overlay">
+        <a href="disciplines.html">Programs</a>
+        <a href="coaches.html">Coaches</a>
+        <a href="transformation.html">Transformation</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="articles.html">Articles</a>
+        <a href="testimonials.html">Testimonials</a>
+        <a href="contact.html" class="mt-4 bg-primary text-center rounded-lg">Join Now</a>
+    </div>
+
+    <section class="h-[60vh] relative flex items-end pb-20 px-6 lg:px-20 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <div class="w-full h-full bg-cover bg-center grayscale"
+                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDza4fgWPJXGfCsTa2U6PM-JOtk1pXu-6mh43g-FDY7uHVXYJbJ_dNCrX72UlwMfCMm64_jEle1qVC1f4zz4OrJcHWxlJ7uPmGCYpzhS1s3VVCfdKXkkqCnP0Y0FPmQyQ8c1Z-B14Hgek8Loz_uR6Z5IUdmf7i6566nyLl3De4iw9Oh7iFD77TddYgrAxOWavMrj4kWkNc9Z4sJYHSus5HZY2vvGy9_9jTjMj46e5rEvpD8u0CVQR8cU32r1h5uEQfCzYZhOg11_mM'); opacity: 0.5;">
+            </div>
+            <div class="hero-overlay absolute inset-0"></div>
+        </div>
+        <div class="relative z-10 max-w-4xl">
+            <span class="text-primary font-bold uppercase tracking-[0.3em] text-xs block mb-4 fade-in-up">Elite
+                Methodologies</span>
+            <h1 class="text-5xl lg:text-7xl font-900 leading-none tracking-tighter uppercase italic mb-6 fade-in-up">
+                Master Every <br /><span class="text-white">Movement</span>
+            </h1>
+            <p class="text-gray-400 text-lg max-w-2xl leading-relaxed fade-in-up">
+                Our comprehensive training ecosystem covers the full spectrum of human performance. From explosive power
+                to endurance, we have a specialized discipline for every goal.
+            </p>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 lg:px-20 bg-background-dark">
+        <div class="max-w-[1280px] mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Discipline 1 -->
+            <div class="glass p-1 rounded-2xl group hover:border-primary/50 transition-colors">
+                <div class="bg-card-dark rounded-xl overflow-hidden h-full flex flex-col">
+                    <div class="aspect-video relative overflow-hidden">
+                        <div
+                            class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity z-10">
+                        </div>
+                        <div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDSu_BXll1Er43Di4VMadf8An0DimPZKH5IvZjFjtG6RHWkOzCCI0DpEwsSye3M9nivR70RjWc9Gkk1Ua_fRXnUgb320wEMfbUZ2RG0ij2QavGZGrCw_dAnRSaKSKTD6qLdh78juQn-s0nQqZgZfggeYS6kM3XFLo_9qoQV5uUyr88UJof5ZnKzXZGDTfFB_3dtyFD7B9zPat6P-vRlKbMbV1Ao83EL2DUE-78wUXuppRe-pZ7HaNBOTmosHkzZjIEOjTC1IdcsKBg');">
+                        </div>
+                        <div
+                            class="absolute top-4 left-4 bg-black/60 backdrop-blur px-3 py-1 rounded text-[10px] font-bold uppercase tracking-widest border border-white/10 z-20">
+                            Hypertrophy</div>
+                    </div>
+                    <div class="p-8 flex flex-col gap-4 flex-grow">
+                        <h3 class="text-2xl font-800 uppercase italic tracking-tight">Bodybuilding</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed">
+                            Precision isolation movements designed for maximum muscle fiber recruitment and aesthetic
+                            development.
+                        </p>
+                        <div class="mt-auto pt-6 border-t border-white/5 flex justify-between items-center">
+                            <span class="text-xs font-bold text-primary uppercase tracking-wider">View Curriculum</span>
+                            <span
+                                class="material-symbols-outlined text-primary text-sm transition-transform group-hover:translate-x-1">arrow_forward</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Discipline 2 -->
+            <div class="glass p-1 rounded-2xl group hover:border-primary/50 transition-colors">
+                <div class="bg-card-dark rounded-xl overflow-hidden h-full flex flex-col">
+                    <div class="aspect-video relative overflow-hidden">
+                        <div
+                            class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity z-10">
+                        </div>
+                        <div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBqHTwS2JDKlmHC5R_7RUyff0GEs8Uq1BUf5D28dqw-ktd6d5HlxK9oftqDS6Y1lh0SHMz21TtYhCcdpbOxfniSgy_Qm5zD9JJnUC1TtZYeiMo8qqDRhDvaKkkZuWq5IbNbh_V1bpS1gWv8WIUOz0kUgvUYhYHpEDJsJrOIB_lbDgAaUwqtp3pBtnUgNPY0j7ghVoDrerXQ8zRUAxOZ6sngWhEYyBy4l1agYBPQe3fJSc3zGvGXOEDRJKujKZb8OEXxl6xAxvLLWxw');">
+                        </div>
+                        <div
+                            class="absolute top-4 left-4 bg-black/60 backdrop-blur px-3 py-1 rounded text-[10px] font-bold uppercase tracking-widest border border-white/10 z-20">
+                            Strength</div>
+                    </div>
+                    <div class="p-8 flex flex-col gap-4 flex-grow">
+                        <h3 class="text-2xl font-800 uppercase italic tracking-tight">Powerlifting</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed">
+                            Compound movements focused on raw force production. Bench, Squat, and Deadlift mastery.
+                        </p>
+                        <div class="mt-auto pt-6 border-t border-white/5 flex justify-between items-center">
+                            <span class="text-xs font-bold text-primary uppercase tracking-wider">View Curriculum</span>
+                            <span
+                                class="material-symbols-outlined text-primary text-sm transition-transform group-hover:translate-x-1">arrow_forward</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Discipline 3 -->
+            <div class="glass p-1 rounded-2xl group hover:border-primary/50 transition-colors">
+                <div class="bg-card-dark rounded-xl overflow-hidden h-full flex flex-col">
+                    <div class="aspect-video relative overflow-hidden">
+                        <div
+                            class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity z-10">
+                        </div>
+                        <div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDXU4kA7eYsfz8j1zTlHxLCKpNa464I6zfgSSQNe4X6A812WwhdNWuyItR9t6xn1jFKfgk_wroyyNp6sY49auAyOXgzF0fYEB9YQbTc05G26OkCCIQfYI-2k3nucsdPbbywN4sU1IfdKp71YQ5wAfmi4MuFfx5O_8x-BYShJhVrP_1GdPZ1hJReZ4D2PqKSs5IPt07d39aX9Q-M7L9go4siDH_ESOr5PBqVpoEK3s6DjdWc7CRjfZHgt8ZlbxVMK4RcAAE18x2Xn2c');">
+                        </div>
+                        <div
+                            class="absolute top-4 left-4 bg-black/60 backdrop-blur px-3 py-1 rounded text-[10px] font-bold uppercase tracking-widest border border-white/10 z-20">
+                            Endurance</div>
+                    </div>
+                    <div class="p-8 flex flex-col gap-4 flex-grow">
+                        <h3 class="text-2xl font-800 uppercase italic tracking-tight">Metabolic Conditioning</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed">
+                            High-intensity interval training designed to maximize caloric burn and cardiovascular
+                            capacity.
+                        </p>
+                        <div class="mt-auto pt-6 border-t border-white/5 flex justify-between items-center">
+                            <span class="text-xs font-bold text-primary uppercase tracking-wider">View Curriculum</span>
+                            <span
+                                class="material-symbols-outlined text-primary text-sm transition-transform group-hover:translate-x-1">arrow_forward</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Discipline 4 -->
+            <div class="glass p-1 rounded-2xl group hover:border-primary/50 transition-colors">
+                <div class="bg-card-dark rounded-xl overflow-hidden h-full flex flex-col">
+                    <div class="aspect-video relative overflow-hidden">
+                        <div
+                            class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity z-10">
+                        </div>
+                        <div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDza4fgWPJXGfCsTa2U6PM-JOtk1pXu-6mh43g-FDY7uHVXYJbJ_dNCrX72UlwMfCMm64_jEle1qVC1f4zz4OrJcHWxlJ7uPmGCYpzhS1s3VVCfdKXkkqCnP0Y0FPmQyQ8c1Z-B14Hgek8Loz_uR6Z5IUdmf7i6566nyLl3De4iw9Oh7iFD77TddYgrAxOWavMrj4kWkNc9Z4sJYHSus5HZY2vvGy9_9jTjMj46e5rEvpD8u0CVQR8cU32r1h5uEQfCzYZhOg11_mM');">
+                        </div>
+                        <div
+                            class="absolute top-4 left-4 bg-black/60 backdrop-blur px-3 py-1 rounded text-[10px] font-bold uppercase tracking-widest border border-white/10 z-20">
+                            Mobility</div>
+                    </div>
+                    <div class="p-8 flex flex-col gap-4 flex-grow">
+                        <h3 class="text-2xl font-800 uppercase italic tracking-tight">Calisthenics</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed">
+                            Bodyweight mastery focusing on control, flexibility, and pure functional strength.
+                        </p>
+                        <div class="mt-auto pt-6 border-t border-white/5 flex justify-between items-center">
+                            <span class="text-xs font-bold text-primary uppercase tracking-wider">View Curriculum</span>
+                            <span
+                                class="material-symbols-outlined text-primary text-sm transition-transform group-hover:translate-x-1">arrow_forward</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Discipline 5 -->
+            <div class="glass p-1 rounded-2xl group hover:border-primary/50 transition-colors">
+                <div class="bg-card-dark rounded-xl overflow-hidden h-full flex flex-col">
+                    <div class="aspect-video relative overflow-hidden">
+                        <div
+                            class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity z-10">
+                        </div>
+                        <div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBpQgIbCphDQW7vvbr0-7tkADpK5pk8w1gFs994Js9Rlh13MSz4JV-Txo4SuU1xbHBBNeva3pJGJtNAyPHNgay_929Ydl4UgvHu9ZmrvZshHFi-qTRI56_XRxNEBfRHgRvxgnfInNAKC-rMXsIGwQD8bisi9_Pdq9ucsBuGG5-5sSwEJekqzf5YGEnm9-h6WidAj3l6zLkurJVX8PEgILmxJu7zGQgOm2THUW7yNJB_l6dYPdUdFVsj-iB2OpYz26clvzijfW7jxD0');">
+                        </div>
+                        <div
+                            class="absolute top-4 left-4 bg-black/60 backdrop-blur px-3 py-1 rounded text-[10px] font-bold uppercase tracking-widest border border-white/10 z-20">
+                            Cross-Training</div>
+                    </div>
+                    <div class="p-8 flex flex-col gap-4 flex-grow">
+                        <h3 class="text-2xl font-800 uppercase italic tracking-tight">Hybrid Athlete</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed">
+                            The ultimate combination of strength and endurance. Prepare for any physical challenge.
+                        </p>
+                        <div class="mt-auto pt-6 border-t border-white/5 flex justify-between items-center">
+                            <span class="text-xs font-bold text-primary uppercase tracking-wider">View Curriculum</span>
+                            <span
+                                class="material-symbols-outlined text-primary text-sm transition-transform group-hover:translate-x-1">arrow_forward</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Discipline 6 -->
+            <div class="glass p-1 rounded-2xl group hover:border-primary/50 transition-colors">
+                <div class="bg-card-dark rounded-xl overflow-hidden h-full flex flex-col">
+                    <div class="aspect-video relative overflow-hidden">
+                        <div
+                            class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity z-10">
+                        </div>
+                        <div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBGOXpD5T53D3IaTruZ6cGh-mL8-YnFHzOCFfMgzcBgY-nqm9r0_drNX5wGGAxrsw78SxwedV1kkl9_ds7WmLZ1e_NtL3-KU_szcGYeqeNvJEG2adr62VH5jCgHYRroCwOifHrXvLfCaQxg_-ylIPXAxfORPVaMnuETva0kZKR5uy-9MFvQEIMxUgNaugzgNgC0Hsbo0joh3xVmyx4OEzvLO7BOphdxZWPaCrQl0OunaGJh7zHexaTt-GV7PsBVZE_lpZD66KQocfM');">
+                        </div>
+                        <div
+                            class="absolute top-4 left-4 bg-black/60 backdrop-blur px-3 py-1 rounded text-[10px] font-bold uppercase tracking-widest border border-white/10 z-20">
+                            Competition</div>
+                    </div>
+                    <div class="p-8 flex flex-col gap-4 flex-grow">
+                        <h3 class="text-2xl font-800 uppercase italic tracking-tight">Elite Prep</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed">
+                            Specific preparation for stage, field, or track events. Peak at the exact right moment.
+                        </p>
+                        <div class="mt-auto pt-6 border-t border-white/5 flex justify-between items-center">
+                            <span class="text-xs font-bold text-primary uppercase tracking-wider">View Curriculum</span>
+                            <span
+                                class="material-symbols-outlined text-primary text-sm transition-transform group-hover:translate-x-1">arrow_forward</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 px-6 lg:px-20 border-t border-white/5 bg-background-dark">
+        <div class="max-w-[1280px] mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <a href="../index.html" class="flex items-center gap-2">
+                <div class="size-6 bg-primary rounded flex items-center justify-center">
+                    <span class="material-symbols-outlined text-white text-sm">fitness_center</span>
+                </div>
+                <h2 class="text-lg font-800 tracking-tighter uppercase italic">Get Fit</h2>
+            </a>
+            <p class="text-gray-500 text-sm">© 2024 Get Fit Luxury Performance. All rights reserved.</p>
+            <div class="flex gap-6">
+                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                        class="material-symbols-outlined">public</span></a>
+                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                        class="material-symbols-outlined">smart_display</span></a>
+                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                        class="material-symbols-outlined">alternate_email</span></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+
+</html>

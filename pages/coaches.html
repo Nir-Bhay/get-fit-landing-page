@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Meet the Coaches | Get Fit Elite Training</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#F97316",
+                        "background-light": "#f7f7f7",
+                        "background-dark": "#0f0f0f",
+                        "card-dark": "#141414",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <link rel="stylesheet" href="../css/styles.css" />
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-white font-display">
+
+    <nav
+        class="fixed top-0 w-full z-50 glass border-b border-white/5 px-6 lg:px-20 py-4 flex items-center justify-between">
+        <a href="../index.html" class="flex items-center gap-2">
+            <div class="size-8 bg-primary rounded flex items-center justify-center">
+                <span class="material-symbols-outlined text-white text-xl">fitness_center</span>
+            </div>
+            <h2 class="text-xl font-800 tracking-tighter uppercase italic">Get Fit</h2>
+        </a>
+        <div class="hidden md:flex items-center gap-8 desktop-nav">
+            <a class="text-sm font-semibold hover:text-primary transition-colors" href="disciplines.html">Programs</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors" href="coaches.html">Coaches</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors"
+                href="transformation.html">Transformation</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors" href="pricing.html">Pricing</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors" href="articles.html">Articles</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors"
+                href="testimonials.html">Testimonials</a>
+        </div>
+        <div class="flex items-center gap-3">
+            <button
+                class="bg-primary hover:bg-orange-600 px-6 py-2.5 rounded-lg text-sm font-bold tracking-tight transition-all btn-press">
+                Join Now
+            </button>
+            <button class="mobile-menu-btn" aria-label="Open menu">
+                <span class="material-symbols-outlined text-white">menu</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation Overlay -->
+    <div class="mobile-nav-backdrop"></div>
+    <div class="mobile-nav-overlay">
+        <a href="disciplines.html">Programs</a>
+        <a href="coaches.html">Coaches</a>
+        <a href="transformation.html">Transformation</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="articles.html">Articles</a>
+        <a href="testimonials.html">Testimonials</a>
+        <a href="contact.html" class="mt-4 bg-primary text-center rounded-lg">Join Now</a>
+    </div>
+
+    <section class="relative min-h-[70vh] flex items-center px-6 lg:px-20 pt-32 pb-20 overflow-hidden">
+        <div
+            class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full opacity-30 pointer-events-none cinematic-glow">
+        </div>
+        <div class="max-w-[1280px] mx-auto text-center z-10">
+            <span class="text-primary font-bold uppercase tracking-[0.4em] text-sm mb-6 block fade-in-up">The Elite
+                Force</span>
+            <h1 class="text-5xl lg:text-8xl font-800 leading-[1] tracking-tighter uppercase italic mb-8 fade-in-up">
+                MEET YOUR <br /><span class="text-primary">WORLD-CLASS</span> COACHES
+            </h1>
+            <p class="text-gray-400 text-lg lg:text-xl max-w-2xl mx-auto leading-relaxed fade-in-up">
+                Our trainers aren't just experts; they are champions, Olympians, and industry pioneers dedicated to
+                unlocking your peak human potential.
+            </p>
+            <div class="mt-12 flex justify-center gap-4 fade-in-up">
+                <div class="flex -space-x-4">
+                    <div class="size-12 rounded-full border-2 border-background-dark overflow-hidden bg-gray-800"
+                        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDSu_BXll1Er43Di4VMadf8An0DimPZKH5IvZjFjtG6RHWkOzCCI0DpEwsSye3M9nivR70RjWc9Gkk1Ua_fRXnUgb320wEMfbUZ2RG0ij2QavGZGrCw_dAnRSaKSKTD6qLdh78juQn-s0nQqZgZfggeYS6kM3XFLo_9qoQV5uUyr88UJof5ZnKzXZGDTfFB_3dtyFD7B9zPat6P-vRlKbMbV1Ao83EL2DUE-78wUXuppRe-pZ7HaNBOTmosHkzZjIEOjTC1IdcsKBg'); background-size: cover;">
+                    </div>
+                    <div class="size-12 rounded-full border-2 border-background-dark overflow-hidden bg-gray-800"
+                        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBpQgIbCphDQW7vvbr0-7tkADpK5pk8w1gFs994Js9Rlh13MSz4JV-Txo4SuU1xbHBBNeva3pJGJtNAyPHNgay_929Ydl4UgvHu9ZmrvZshHFi-qTRI56_XRxNEBfRHgRvxgnfInNAKC-rMXsIGwQD8bisi9_Pdq9ucsBuGG5-5sSwEJekqzf5YGEnm9-h6WidAj3l6zLkurJVX8PEgILmxJu7zGQgOm2THUW7yNJB_l6dYPdUdFVsj-iB2OpYz26clvzijfW7jxD0'); background-size: cover;">
+                    </div>
+                    <div class="size-12 rounded-full border-2 border-background-dark overflow-hidden bg-gray-800"
+                        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDXU4kA7eYsfz8j1zTlHxLCKpNa464I6zfgSSQNe4X6A812WwhdNWuyItR9t6xn1jFKfgk_wroyyNp6sY49auAyOXgzF0fYEB9YQbTc05G26OkCCIQfYI-2k3nucsdPbbywN4sU1IfdKp71YQ5wAfmi4MuFfx5O_8x-BYShJhVrP_1GdPZ1hJReZ4D2PqKSs5IPt07d39aX9Q-M7L9go4siDH_ESOr5PBqVpoEK3s6DjdWc7CRjfZHgt8ZlbxVMK4RcAAE18x2Xn2c'); background-size: cover;">
+                    </div>
+                    <div
+                        class="size-12 rounded-full border-2 border-background-dark glass flex items-center justify-center text-xs font-bold">
+                        +12</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 lg:px-20 bg-background-dark">
+        <div class="max-w-[1280px] mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Coach Card 1 -->
+                <div
+                    class="group flex flex-col glass rounded-2xl overflow-hidden hover:border-primary/40 transition-all duration-500">
+                    <div
+                        class="relative aspect-[3/4] overflow-hidden grayscale group-hover:grayscale-0 transition-all duration-700">
+                        <div class="w-full h-full bg-center bg-cover scale-105 group-hover:scale-100 transition-transform duration-700"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDSu_BXll1Er43Di4VMadf8An0DimPZKH5IvZjFjtG6RHWkOzCCI0DpEwsSye3M9nivR70RjWc9Gkk1Ua_fRXnUgb320wEMfbUZ2RG0ij2QavGZGrCw_dAnRSaKSKTD6qLdh78juQn-s0nQqZgZfggeYS6kM3XFLo_9qoQV5uUyr88UJof5ZnKzXZGDTfFB_3dtyFD7B9zPat6P-vRlKbMbV1Ao83EL2DUE-78wUXuppRe-pZ7HaNBOTmosHkzZjIEOjTC1IdcsKBg');">
+                        </div>
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent opacity-80">
+                        </div>
+                        <div class="absolute bottom-6 left-6 right-6">
+                            <span
+                                class="text-primary text-xs font-bold uppercase tracking-widest bg-primary/10 px-3 py-1 rounded">Head
+                                Coach</span>
+                        </div>
+                    </div>
+                    <div class="p-8 flex flex-col gap-4">
+                        <h3 class="text-3xl font-800 uppercase italic tracking-tighter">Viktor Drago</h3>
+                        <p class="text-primary font-bold text-sm tracking-widest uppercase">Specialization: Hypertrophy
+                            &amp; Power</p>
+                        <p class="text-gray-400 font-light leading-relaxed text-sm">
+                            With over 15 years of elite bodybuilding experience, Viktor focuses on progressive overload
+                            and biomechanical optimization to build massive, functional muscle.
+                        </p>
+                        <div class="pt-4 border-t border-white/5 flex justify-between items-center">
+                            <span class="text-[10px] text-gray-500 uppercase tracking-widest">Master Trainer</span>
+                            <div class="flex gap-3">
+                                <span
+                                    class="material-symbols-outlined text-gray-400 text-lg hover:text-primary cursor-pointer">share</span>
+                                <span
+                                    class="material-symbols-outlined text-gray-400 text-lg hover:text-primary cursor-pointer">verified</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Coach Card 2 -->
+                <div
+                    class="group flex flex-col glass rounded-2xl overflow-hidden hover:border-primary/40 transition-all duration-500">
+                    <div
+                        class="relative aspect-[3/4] overflow-hidden grayscale group-hover:grayscale-0 transition-all duration-700">
+                        <div class="w-full h-full bg-center bg-cover scale-105 group-hover:scale-100 transition-transform duration-700"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDXU4kA7eYsfz8j1zTlHxLCKpNa464I6zfgSSQNe4X6A812WwhdNWuyItR9t6xn1jFKfgk_wroyyNp6sY49auAyOXgzF0fYEB9YQbTc05G26OkCCIQfYI-2k3nucsdPbbywN4sU1IfdKp71YQ5wAfmi4MuFfx5O_8x-BYShJhVrP_1GdPZ1hJReZ4D2PqKSs5IPt07d39aX9Q-M7L9go4siDH_ESOr5PBqVpoEK3s6DjdWc7CRjfZHgt8ZlbxVMK4RcAAE18x2Xn2c');">
+                        </div>
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent opacity-80">
+                        </div>
+                        <div class="absolute bottom-6 left-6 right-6">
+                            <span
+                                class="text-primary text-xs font-bold uppercase tracking-widest bg-primary/10 px-3 py-1 rounded">Elite
+                                Specialist</span>
+                        </div>
+                    </div>
+                    <div class="p-8 flex flex-col gap-4">
+                        <h3 class="text-3xl font-800 uppercase italic tracking-tighter">Sarah Vance</h3>
+                        <p class="text-primary font-bold text-sm tracking-widest uppercase">Specialization:
+                            High-Intensity Metabolic</p>
+                        <p class="text-gray-400 font-light leading-relaxed text-sm">
+                            A former Olympic heptathlete, Sarah specializes in explosive performance and metabolic
+                            conditioning. Her programs are designed for maximum fat oxidation.
+                        </p>
+                        <div class="pt-4 border-t border-white/5 flex justify-between items-center">
+                            <span class="text-[10px] text-gray-500 uppercase tracking-widest">Performance Lead</span>
+                            <div class="flex gap-3">
+                                <span
+                                    class="material-symbols-outlined text-gray-400 text-lg hover:text-primary cursor-pointer">share</span>
+                                <span
+                                    class="material-symbols-outlined text-gray-400 text-lg hover:text-primary cursor-pointer">verified</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Coach Card 3 -->
+                <div
+                    class="group flex flex-col glass rounded-2xl overflow-hidden hover:border-primary/40 transition-all duration-500">
+                    <div
+                        class="relative aspect-[3/4] overflow-hidden grayscale group-hover:grayscale-0 transition-all duration-700">
+                        <div class="w-full h-full bg-center bg-cover scale-105 group-hover:scale-100 transition-transform duration-700"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBpQgIbCphDQW7vvbr0-7tkADpK5pk8w1gFs994Js9Rlh13MSz4JV-Txo4SuU1xbHBBNeva3pJGJtNAyPHNgay_929Ydl4UgvHu9ZmrvZshHFi-qTRI56_XRxNEBfRHgRvxgnfInNAKC-rMXsIGwQD8bisi9_Pdq9ucsBuGG5-5sSwEJekqzf5YGEnm9-h6WidAj3l6zLkurJVX8PEgILmxJu7zGQgOm2THUW7yNJB_l6dYPdUdFVsj-iB2OpYz26clvzijfW7jxD0');">
+                        </div>
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent opacity-80">
+                        </div>
+                        <div class="absolute bottom-6 left-6 right-6">
+                            <span
+                                class="text-primary text-xs font-bold uppercase tracking-widest bg-primary/10 px-3 py-1 rounded">Strength
+                                Architect</span>
+                        </div>
+                    </div>
+                    <div class="p-8 flex flex-col gap-4">
+                        <h3 class="text-3xl font-800 uppercase italic tracking-tighter">Marcus Thorne</h3>
+                        <p class="text-primary font-bold text-sm tracking-widest uppercase">Specialization:
+                            Bio-Performance</p>
+                        <p class="text-gray-400 font-light leading-relaxed text-sm">
+                            Marcus bridges the gap between science and iron. Using data-driven tracking, he crafts
+                            specific protocols for executive clients seeking peak physical clarity.
+                        </p>
+                        <div class="pt-4 border-t border-white/5 flex justify-between items-center">
+                            <span class="text-[10px] text-gray-500 uppercase tracking-widest">Master Trainer</span>
+                            <div class="flex gap-3">
+                                <span
+                                    class="material-symbols-outlined text-gray-400 text-lg hover:text-primary cursor-pointer">share</span>
+                                <span
+                                    class="material-symbols-outlined text-gray-400 text-lg hover:text-primary cursor-pointer">verified</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Coach Card 4 -->
+                <div
+                    class="group flex flex-col glass rounded-2xl overflow-hidden hover:border-primary/40 transition-all duration-500">
+                    <div
+                        class="relative aspect-[3/4] overflow-hidden grayscale group-hover:grayscale-0 transition-all duration-700">
+                        <div class="w-full h-full bg-center bg-cover scale-105 group-hover:scale-100 transition-transform duration-700"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDza4fgWPJXGfCsTa2U6PM-JOtk1pXu-6mh43g-FDY7uHVXYJbJ_dNCrX72UlwMfCMm64_jEle1qVC1f4zz4OrJcHWxlJ7uPmGCYpzhS1s3VVCfdKXkkqCnP0Y0FPmQyQ8c1Z-B14Hgek8Loz_uR6Z5IUdmf7i6566nyLl3De4iw9Oh7iFD77TddYgrAxOWavMrj4kWkNc9Z4sJYHSus5HZY2vvGy9_9jTjMj46e5rEvpD8u0CVQR8cU32r1h5uEQfCzYZhOg11_mM');">
+                        </div>
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent opacity-80">
+                        </div>
+                        <div class="absolute bottom-6 left-6 right-6">
+                            <span
+                                class="text-primary text-xs font-bold uppercase tracking-widest bg-primary/10 px-3 py-1 rounded">Conditioning
+                                Pro</span>
+                        </div>
+                    </div>
+                    <div class="p-8 flex flex-col gap-4">
+                        <h3 class="text-3xl font-800 uppercase italic tracking-tighter">Elena Rossi</h3>
+                        <p class="text-primary font-bold text-sm tracking-widest uppercase">Specialization: Mobility
+                            &amp; Agility</p>
+                        <p class="text-gray-400 font-light leading-relaxed text-sm">
+                            Elena ensures that your power has no limits. Her training protocols emphasize joint
+                            longevity, flexibility, and fluid movement for the modern athlete.
+                        </p>
+                        <div class="pt-4 border-t border-white/5 flex justify-between items-center">
+                            <span class="text-[10px] text-gray-500 uppercase tracking-widest">Movement Specialist</span>
+                            <div class="flex gap-3">
+                                <span
+                                    class="material-symbols-outlined text-gray-400 text-lg hover:text-primary cursor-pointer">share</span>
+                                <span
+                                    class="material-symbols-outlined text-gray-400 text-lg hover:text-primary cursor-pointer">verified</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Coach Card 5 -->
+                <div
+                    class="group flex flex-col glass rounded-2xl overflow-hidden hover:border-primary/40 transition-all duration-500">
+                    <div
+                        class="relative aspect-[3/4] overflow-hidden grayscale group-hover:grayscale-0 transition-all duration-700">
+                        <div class="w-full h-full bg-center bg-cover scale-105 group-hover:scale-100 transition-transform duration-700"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBGOXpD5T53D3IaTruZ6cGh-mL8-YnFHzOCFfMgzcBgY-nqm9r0_drNX5wGGAxrsw78SxwedV1kkl9_ds7WmLZ1e_NtL3-KU_szcGYeqeNvJEG2adr62VH5jCgHYRroCwOifHrXvLfCaQxg_-ylIPXAxfORPVaMnuETva0kZKR5uy-9MFvQEIMxUgNaugzgNgC0Hsbo0joh3xVmyx4OEzvLO7BOphdxZWPaCrQl0OunaGJh7zHexaTt-GV7PsBVZE_lpZD66KQocfM');">
+                        </div>
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent opacity-80">
+                        </div>
+                        <div class="absolute bottom-6 left-6 right-6">
+                            <span
+                                class="text-primary text-xs font-bold uppercase tracking-widest bg-primary/10 px-3 py-1 rounded">Core
+                                Master</span>
+                        </div>
+                    </div>
+                    <div class="p-8 flex flex-col gap-4">
+                        <h3 class="text-3xl font-800 uppercase italic tracking-tighter">David Chen</h3>
+                        <p class="text-primary font-bold text-sm tracking-widest uppercase">Specialization: Core &amp;
+                            Calisthenics</p>
+                        <p class="text-gray-400 font-light leading-relaxed text-sm">
+                            David believes your own body is the ultimate gym. He teaches mastery of bodyweight movement
+                            to develop rock-solid core stability and balance.
+                        </p>
+                        <div class="pt-4 border-t border-white/5 flex justify-between items-center">
+                            <span class="text-[10px] text-gray-500 uppercase tracking-widest">Senior Coach</span>
+                            <div class="flex gap-3">
+                                <span
+                                    class="material-symbols-outlined text-gray-400 text-lg hover:text-primary cursor-pointer">share</span>
+                                <span
+                                    class="material-symbols-outlined text-gray-400 text-lg hover:text-primary cursor-pointer">verified</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Coach Card 6 -->
+                <div
+                    class="group flex flex-col glass rounded-2xl overflow-hidden hover:border-primary/40 transition-all duration-500">
+                    <div
+                        class="relative aspect-[3/4] overflow-hidden grayscale group-hover:grayscale-0 transition-all duration-700">
+                        <div class="w-full h-full bg-center bg-cover scale-105 group-hover:scale-100 transition-transform duration-700"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDpkaFvawSRblSNkqr6Xb5-TC8JcyJd9F9tLeV85Vubx0qWCNVAbIIaplCXG3GkXp2pmLn39KjppZSkyGk3rNPTyx1Np3uNFK3w3Zye7VP3hjl1cucK2tFbnLXhyMbfICpggwAL84Crsfq3AxTdzOzvlEDot0cXuNie1MdXTOL5dlzCKNTjKkCWc_SdWLStjlGNtBZA38K7GGRRDNxOHhAL32o3A3OO71gtdXoo8cKlpVAtBrg_jHoSUbNYtXpPjsjkgCYpyXmLBOg');">
+                        </div>
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent opacity-80">
+                        </div>
+                        <div class="absolute bottom-6 left-6 right-6">
+                            <span
+                                class="text-primary text-xs font-bold uppercase tracking-widest bg-primary/10 px-3 py-1 rounded">Endurance
+                                Elite</span>
+                        </div>
+                    </div>
+                    <div class="p-8 flex flex-col gap-4">
+                        <h3 class="text-3xl font-800 uppercase italic tracking-tighter">Aria Stark</h3>
+                        <p class="text-primary font-bold text-sm tracking-widest uppercase">Specialization: Hybrid
+                            Endurance</p>
+                        <p class="text-gray-400 font-light leading-relaxed text-sm">
+                            Aria focuses on building the engine. Her hybrid approach combines long-duration stamina with
+                            short-burst power for the ultimate performance profile.
+                        </p>
+                        <div class="pt-4 border-t border-white/5 flex justify-between items-center">
+                            <span class="text-[10px] text-gray-500 uppercase tracking-widest">Endurance Lead</span>
+                            <div class="flex gap-3">
+                                <span
+                                    class="material-symbols-outlined text-gray-400 text-lg hover:text-primary cursor-pointer">share</span>
+                                <span
+                                    class="material-symbols-outlined text-gray-400 text-lg hover:text-primary cursor-pointer">verified</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 lg:px-20 relative">
+        <div class="absolute inset-0 cinematic-glow opacity-20"></div>
+        <div class="max-w-[1280px] mx-auto grid lg:grid-cols-2 gap-20 items-center relative z-10">
+            <div>
+                <span class="text-primary font-bold uppercase tracking-[0.3em] text-xs">Our Standard</span>
+                <h2 class="text-4xl lg:text-5xl font-800 uppercase italic leading-tight mt-4 mb-8">MORE THAN JUST
+                    <br />A WORKOUT
+                </h2>
+                <div class="space-y-10">
+                    <div class="flex gap-6 items-start">
+                        <div
+                            class="size-14 rounded-xl glass flex items-center justify-center shrink-0 border border-primary/20">
+                            <span class="material-symbols-outlined text-primary text-3xl">psychology</span>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold uppercase italic tracking-wider">Mindset Coaching</h4>
+                            <p class="text-gray-400 text-sm mt-2 leading-relaxed">Our coaches are trained in behavioral
+                                psychology to help you break through mental barriers and plateaus.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-6 items-start">
+                        <div
+                            class="size-14 rounded-xl glass flex items-center justify-center shrink-0 border border-primary/20">
+                            <span class="material-symbols-outlined text-primary text-3xl">biotech</span>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold uppercase italic tracking-wider">Bio-tracking Integration</h4>
+                            <p class="text-gray-400 text-sm mt-2 leading-relaxed">We use elite wearable data to adjust
+                                your recovery and intensity in real-time for optimal progress.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-6 items-start">
+                        <div
+                            class="size-14 rounded-xl glass flex items-center justify-center shrink-0 border border-primary/20">
+                            <span class="material-symbols-outlined text-primary text-3xl">restaurant</span>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold uppercase italic tracking-wider">Bespoke Nutrition</h4>
+                            <p class="text-gray-400 text-sm mt-2 leading-relaxed">Every coach works alongside our
+                                in-house nutritionists to ensure your fuel matches your output.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="rounded-2xl overflow-hidden border border-white/10 aspect-square">
+                    <div class="w-full h-full bg-center bg-cover grayscale"
+                        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBqHTwS2JDKlmHC5R_7RUyff0GEs8Uq1BUf5D28dqw-ktd6d5HlxK9oftqDS6Y1lh0SHMz21TtYhCcdpbOxfniSgy_Qm5zD9JJnUC1TtZYeiMo8qqDRhDvaKkkZuWq5IbNbh_V1bpS1gWv8WIUOz0kUgvUYhYHpEDJsJrOIB_lbDgAaUwqtp3pBtnUgNPY0j7ghVoDrerXQ8zRUAxOZ6sngWhEYyBy4l1agYBPQe3fJSc3zGvGXOEDRJKujKZb8OEXxl6xAxvLLWxw');">
+                    </div>
+                </div>
+                <div class="absolute -bottom-8 -left-8 glass p-8 rounded-2xl max-w-xs">
+                    <div class="text-primary text-5xl font-800 italic">100%</div>
+                    <p class="text-sm font-bold uppercase tracking-widest mt-2">Personalized Strategy</p>
+                    <p class="text-xs text-gray-400 mt-2">Every movement, every meal, every minute accounted for.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 lg:px-20 bg-background-dark">
+        <div class="max-w-[1280px] mx-auto glass rounded-3xl p-16 text-center relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-1/3 h-full bg-primary/5 -skew-x-12"></div>
+            <h2 class="text-4xl lg:text-6xl font-800 uppercase italic mb-8 relative z-10">READY TO TRAIN WITH
+                <br /><span class="text-primary">THE BEST?</span>
+            </h2>
+            <p class="text-gray-400 text-lg max-w-2xl mx-auto mb-12 relative z-10">
+                Book a consultation with one of our elite coaches today and take the first step toward your ultimate
+                physical evolution.
+            </p>
+            <div class="flex flex-wrap justify-center gap-6 relative z-10">
+                <button
+                    class="bg-primary hover:bg-orange-600 px-10 py-5 rounded-xl text-lg font-bold uppercase tracking-widest transition-all">Book
+                    Consultation</button>
+                <button
+                    class="bg-white/5 hover:bg-white/10 border border-white/10 px-10 py-5 rounded-xl text-lg font-bold uppercase tracking-widest transition-all">See
+                    Programs</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 px-6 lg:px-20 border-t border-white/5">
+        <div class="max-w-[1280px] mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <a href="../index.html" class="flex items-center gap-2">
+                <div class="size-6 bg-primary rounded flex items-center justify-center">
+                    <span class="material-symbols-outlined text-white text-sm">fitness_center</span>
+                </div>
+                <h2 class="text-lg font-800 tracking-tighter uppercase italic">Get Fit</h2>
+            </a>
+            <p class="text-gray-500 text-sm">© 2024 Get Fit Luxury Performance. All rights reserved.</p>
+            <div class="flex gap-6">
+                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                        class="material-symbols-outlined">public</span></a>
+                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                        class="material-symbols-outlined">smart_display</span></a>
+                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                        class="material-symbols-outlined">alternate_email</span></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Transformation Stories | Get Fit Elite Training</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#F97316",
+                        "background-light": "#f7f7f7",
+                        "background-dark": "#0f0f0f",
+                        "card-dark": "#141414",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"],
+                        "serif": ["Playfair Display", "serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <link rel="stylesheet" href="../css/styles.css" />
+    <style>
+        .masonry {
+            column-count: 1;
+            column-gap: 1.5rem;
+        }
+
+        @media (min-width: 640px) {
+            .masonry {
+                column-count: 2;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .masonry {
+                column-count: 3;
+            }
+        }
+
+        .masonry-item {
+            break-inside: avoid;
+            margin-bottom: 1.5rem;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-white font-display">
+
+    <nav
+        class="fixed top-0 w-full z-50 glass border-b border-white/5 px-6 lg:px-20 py-4 flex items-center justify-between">
+        <a href="../index.html" class="flex items-center gap-2">
+            <div class="size-8 bg-primary rounded flex items-center justify-center">
+                <span class="material-symbols-outlined text-white text-xl">fitness_center</span>
+            </div>
+            <h2 class="text-xl font-800 tracking-tighter uppercase italic">Get Fit</h2>
+        </a>
+        <div class="hidden md:flex items-center gap-8 desktop-nav">
+            <a class="text-sm font-semibold hover:text-primary transition-colors" href="disciplines.html">Programs</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors" href="coaches.html">Coaches</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors"
+                href="transformation.html">Transformation</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors" href="pricing.html">Pricing</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors" href="articles.html">Articles</a>
+            <a class="text-sm font-semibold hover:text-primary transition-colors"
+                href="testimonials.html">Testimonials</a>
+        </div>
+        <div class="flex items-center gap-3">
+            <button onclick="window.location.href='contact.html'"
+                class="bg-primary hover:bg-orange-600 px-6 py-2.5 rounded-lg text-sm font-bold tracking-tight transition-all btn-press">
+                Join Now
+            </button>
+            <button class="mobile-menu-btn" aria-label="Open menu">
+                <span class="material-symbols-outlined text-white">menu</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation Overlay -->
+    <div class="mobile-nav-backdrop"></div>
+    <div class="mobile-nav-overlay">
+        <a href="disciplines.html">Programs</a>
+        <a href="coaches.html">Coaches</a>
+        <a href="transformation.html">Transformation</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="articles.html">Articles</a>
+        <a href="testimonials.html">Testimonials</a>
+        <a href="contact.html" class="mt-4 bg-primary text-center rounded-lg">Join Now</a>
+    </div>
+
+    <section class="relative min-h-[90vh] flex items-center px-6 lg:px-20 pt-32 pb-20 overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-full opacity-30 pointer-events-none cinematic-glow"></div>
+        <div class="max-w-[1280px] mx-auto w-full">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-5 z-10">
+                    <span class="text-primary font-bold uppercase tracking-[0.3em] text-xs mb-4 block">Featured
+                        Transformation</span>
+                    <h1 class="text-5xl lg:text-7xl font-800 leading-[1.1] tracking-tighter uppercase italic mb-6">
+                        The <span class="text-primary">Elias</span> <br />Odyssey
+                    </h1>
+                    <p class="font-serif italic text-2xl text-gray-300 leading-relaxed mb-8">
+                        "From a desk-bound executive to a peak performance athlete, Elias reclaimed his vitality through
+                        a 12-month evolution of discipline and biological optimization."
+                    </p>
+                    <div class="space-y-6 text-gray-400 leading-relaxed mb-10">
+                        <p>In early 2023, Elias walked into Get Fit carrying the weight of a high-stress career and a
+                            body that no longer felt like his own. He didn't just need a workout; he needed a
+                            fundamental shift in how he existed.</p>
+                        <div class="flex gap-8 border-y border-white/10 py-6">
+                            <div>
+                                <p class="text-primary font-bold text-2xl">-42lbs</p>
+                                <p class="text-[10px] uppercase tracking-widest">Weight Loss</p>
+                            </div>
+                            <div>
+                                <p class="text-white font-bold text-2xl">18%</p>
+                                <p class="text-[10px] uppercase tracking-widest">Body Fat Reduction</p>
+                            </div>
+                            <div>
+                                <p class="text-white font-bold text-2xl">3.5x</p>
+                                <p class="text-[10px] uppercase tracking-widest">Strength Increase</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button
+                        class="bg-primary hover:bg-orange-600 px-8 py-4 rounded-lg text-sm font-bold uppercase tracking-widest transition-all">
+                        Read Elias's Full Journal
+                    </button>
+                </div>
+                <div class="lg:col-span-7 relative grid grid-cols-2 gap-4">
+                    <div class="relative group">
+                        <div
+                            class="absolute top-4 left-4 z-20 bg-black/60 backdrop-blur-md px-3 py-1 rounded text-[10px] font-bold uppercase tracking-widest border border-white/10">
+                            Before</div>
+                        <div
+                            class="aspect-[3/4] rounded-2xl overflow-hidden border border-white/10 grayscale brightness-75 group-hover:grayscale-0 transition-all duration-700">
+                            <div class="w-full h-full bg-center bg-cover"
+                                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCmZCHV-mvOqYejOf9T-wxuoNEbfoyduLh7Ds0qYHz0TcMPCjIfpo1o37Hk7ToyKdBDfGZKxnCbZbrPjk2xkBuwIuXNGehbzXfG0WlA7v7Uh_-IEcM1Dw8e9U4AXz3tUb_RkA1RN6pEXbVMwp0PDFMf9VqPNmyTpsoHHIOISzsWdMTxweaVXnWGAQBpgS3eQ-Am37HNSZQwg4QrpZJwIkmvMrlbQ7DNMHcF-AN4NpTnZZBNuYYAOdxGr38qncK-kBw8BYj59AmLSwI');">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="relative group mt-12">
+                        <div
+                            class="absolute top-4 left-4 z-20 bg-primary px-3 py-1 rounded text-[10px] font-bold uppercase tracking-widest shadow-xl">
+                            After</div>
+                        <div
+                            class="aspect-[3/4] rounded-2xl overflow-hidden border-2 border-primary/30 shadow-[0_0_50px_rgba(249,115,22,0.15)] group-hover:scale-[1.02] transition-all duration-700">
+                            <div class="w-full h-full bg-center bg-cover"
+                                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDSu_BXll1Er43Di4VMadf8An0DimPZKH5IvZjFjtG6RHWkOzCCI0DpEwsSye3M9nivR70RjWc9Gkk1Ua_fRXnUgb320wEMfbUZ2RG0ij2QavGZGrCw_dAnRSaKSKTD6qLdh78juQn-s0nQqZgZfggeYS6kM3XFLo_9qoQV5uUyr88UJof5ZnKzXZGDTfFB_3dtyFD7B9zPat6P-vRlKbMbV1Ao83EL2DUE-78wUXuppRe-pZ7HaNBOTmosHkzZjIEOjTC1IdcsKBg');">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 lg:px-20 bg-background-dark">
+        <div class="max-w-[1280px] mx-auto">
+            <div class="text-center mb-16">
+                <span class="text-primary font-bold uppercase tracking-[0.3em] text-xs">Community Success</span>
+                <h2 class="text-4xl lg:text-5xl font-800 uppercase italic mt-4">The Wall of Power</h2>
+            </div>
+            <div class="masonry">
+                <!-- Story Cards -->
+                <div
+                    class="masonry-item glass rounded-2xl overflow-hidden group hover:border-primary/50 transition-all">
+                    <div class="aspect-[4/5] overflow-hidden">
+                        <div class="w-full h-full bg-center bg-cover transition-transform duration-700 group-hover:scale-110"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBqHTwS2JDKlmHC5R_7RUyff0GEs8Uq1BUf5D28dqw-ktd6d5HlxK9oftqDS6Y1lh0SHMz21TtYhCcdpbOxfniSgy_Qm5zD9JJnUC1TtZYeiMo8qqDRhDvaKkkZuWq5IbNbh_V1bpS1gWv8WIUOz0kUgvUYhYHpEDJsJrOIB_lbDgAaUwqtp3pBtnUgNPY0j7ghVoDrerXQ8zRUAxOZ6sngWhEYyBy4l1agYBPQe3fJSc3zGvGXOEDRJKujKZb8OEXxl6xAxvLLWxw');">
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-800 uppercase italic tracking-tighter mb-3 leading-tight">Sarah's
+                            Silent Strength</h3>
+                        <p class="font-serif italic text-gray-400 leading-relaxed">"I discovered that my true power
+                            wasn't in the mirror, but in the weights I never thought I could lift..."</p>
+                        <div class="mt-6 flex items-center justify-between border-t border-white/5 pt-4">
+                            <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-primary">Elite
+                                Athlete</span>
+                            <span class="material-symbols-outlined text-gray-500 text-sm">open_in_new</span>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="masonry-item glass rounded-2xl overflow-hidden group hover:border-primary/50 transition-all">
+                    <div class="aspect-square overflow-hidden">
+                        <div class="w-full h-full bg-center bg-cover transition-transform duration-700 group-hover:scale-110"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBGOXpD5T53D3IaTruZ6cGh-mL8-YnFHzOCFfMgzcBgY-nqm9r0_drNX5wGGAxrsw78SxwedV1kkl9_ds7WmLZ1e_NtL3-KU_szcGYeqeNvJEG2adr62VH5jCgHYRroCwOifHrXvLfCaQxg_-ylIPXAxfORPVaMnuETva0kZKR5uy-9MFvQEIMxUgNaugzgNgC0Hsbo0joh3xVmyx4OEzvLO7BOphdxZWPaCrQl0OunaGJh7zHexaTt-GV7PsBVZE_lpZD66KQocfM');">
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-800 uppercase italic tracking-tighter mb-3 leading-tight">The
+                            Sculptor's Path</h3>
+                        <p class="font-serif italic text-gray-400 leading-relaxed">"Marcus spent three months focusing
+                            purely on functional hypertrophy. The result? A complete aesthetic overhaul."</p>
+                        <div class="mt-6 flex items-center justify-between border-t border-white/5 pt-4">
+                            <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-primary">Muscle
+                                Gain</span>
+                            <span class="material-symbols-outlined text-gray-500 text-sm">open_in_new</span>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="masonry-item glass rounded-2xl overflow-hidden group hover:border-primary/50 transition-all">
+                    <div class="aspect-[3/4] overflow-hidden">
+                        <div class="w-full h-full bg-center bg-cover transition-transform duration-700 group-hover:scale-110"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDXU4kA7eYsfz8j1zTlHxLCKpNa464I6zfgSSQNe4X6A812WwhdNWuyItR9t6xn1jFKfgk_wroyyNp6sY49auAyOXgzF0fYEB9YQbTc05G26OkCCIQfYI-2k3nucsdPbbywN4sU1IfdKp71YQ5wAfmi4MuFfx5O_8x-BYShJhVrP_1GdPZ1hJReZ4D2PqKSs5IPt07d39aX9Q-M7L9go4siDH_ESOr5PBqVpoEK3s6DjdWc7CRjfZHgt8ZlbxVMK4RcAAE18x2Xn2c');">
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-800 uppercase italic tracking-tighter mb-3 leading-tight">Breaking
+                            Boundaries</h3>
+                        <p class="font-serif italic text-gray-400 leading-relaxed">"James didn't believe he could run a
+                            mile. Now, he's training for his first hybrid competition."</p>
+                        <div class="mt-6 flex items-center justify-between border-t border-white/5 pt-4">
+                            <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-primary">Cardio
+                                Master</span>
+                            <span class="material-symbols-outlined text-gray-500 text-sm">open_in_new</span>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="masonry-item glass rounded-2xl overflow-hidden group hover:border-primary/50 transition-all">
+                    <div class="aspect-video overflow-hidden">
+                        <div class="w-full h-full bg-center bg-cover transition-transform duration-700 group-hover:scale-110"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDza4fgWPJXGfCsTa2U6PM-JOtk1pXu-6mh43g-FDY7uHVXYJbJ_dNCrX72UlwMfCMm64_jEle1qVC1f4zz4OrJcHWxlJ7uPmGCYpzhS1s3VVCfdKXkkqCnP0Y0FPmQyQ8c1Z-B14Hgek8Loz_uR6Z5IUdmf7i6566nyLl3De4iw9Oh7iFD77TddYgrAxOWavMrj4kWkNc9Z4sJYHSus5HZY2vvGy9_9jTjMj46e5rEvpD8u0CVQR8cU32r1h5uEQfCzYZhOg11_mM');">
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-800 uppercase italic tracking-tighter mb-3 leading-tight">The Endurance
+                            Shift</h3>
+                        <p class="font-serif italic text-gray-400 leading-relaxed">"When your heart health becomes your
+                            priority, your life changes."</p>
+                        <div class="mt-6 flex items-center justify-between border-t border-white/5 pt-4">
+                            <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-primary">Fat Loss</span>
+                            <span class="material-symbols-outlined text-gray-500 text-sm">open_in_new</span>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="masonry-item glass rounded-2xl overflow-hidden group hover:border-primary/50 transition-all">
+                    <div class="aspect-[4/5] overflow-hidden">
+                        <div class="w-full h-full bg-center bg-cover transition-transform duration-700 group-hover:scale-110"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBpQgIbCphDQW7vvbr0-7tkADpK5pk8w1gFs994Js9Rlh13MSz4JV-Txo4SuU1xbHBBNeva3pJGJtNAyPHNgay_929Ydl4UgvHu9ZmrvZshHFi-qTRI56_XRxNEBfRHgRvxgnfInNAKC-rMXsIGwQD8bisi9_Pdq9ucsBuGG5-5sSwEJekqzf5YGEnm9-h6WidAj3l6zLkurJVX8PEgILmxJu7zGQgOm2THUW7yNJB_l6dYPdUdFVsj-iB2OpYz26clvzijfW7jxD0');">
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-800 uppercase italic tracking-tighter mb-3 leading-tight">Beyond the
+                            Gym Walls</h3>
+                        <p class="font-serif italic text-gray-400 leading-relaxed">"Physical strength leads to mental
+                            clarity. David's story is about more than muscle."</p>
+                        <div class="mt-6 flex items-center justify-between border-t border-white/5 pt-4">
+                            <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-primary">Corporate
+                                Elite</span>
+                            <span class="material-symbols-outlined text-gray-500 text-sm">open_in_new</span>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="masonry-item glass rounded-2xl overflow-hidden group hover:border-primary/50 transition-all">
+                    <div class="aspect-square overflow-hidden">
+                        <div class="w-full h-full bg-center bg-cover transition-transform duration-700 group-hover:scale-110"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDpkaFvawSRblSNkqr6Xb5-TC8JcyJd9F9tLeV85Vubx0qWCNVAbIIaplCXG3GkXp2pmLn39KjppZSkyGk3rNPTyx1Np3uNFK3w3Zye7VP3hjl1cucK2tFbnLXhyMbfICpggwAL84Crsfq3AxTdzOzvlEDot0cXuNie1MdXTOL5dlzCKNTjKkCWc_SdWLStjlGNtBZA38K7GGRRDNxOHhAL32o3A3OO71gtdXoo8cKlpVAtBrg_jHoSUbNYtXpPjsjkgCYpyXmLBOg');">
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-800 uppercase italic tracking-tighter mb-3 leading-tight">Freedom in
+                            Movement</h3>
+                        <p class="font-serif italic text-gray-400 leading-relaxed">"Mobility was the missing link. Maya
+                            discovered that strength is nothing without range of motion."</p>
+                        <div class="mt-6 flex items-center justify-between border-t border-white/5 pt-4">
+                            <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-primary">Strength</span>
+                            <span class="material-symbols-outlined text-gray-500 text-sm">open_in_new</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-16 text-center">
+                <button
+                    class="bg-white/5 hover:bg-white/10 border border-white/10 px-12 py-5 rounded-lg text-sm font-bold uppercase tracking-widest transition-all">
+                    Load More Stories
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 lg:px-20 relative overflow-hidden">
+        <div class="absolute inset-0 cinematic-glow opacity-20"></div>
+        <div
+            class="max-w-[1280px] mx-auto glass rounded-3xl p-12 lg:p-24 relative z-10 text-center flex flex-col items-center">
+            <h2 class="text-4xl lg:text-6xl font-800 uppercase italic tracking-tighter mb-6 leading-none">
+                Your Story <span class="text-primary">Starts Today</span>
+            </h2>
+            <p class="max-w-2xl text-gray-400 text-lg mb-10 leading-relaxed">
+                Every elite transformation begins with a single decision. Join the ranks of those who refused to settle
+                for anything less than excellence.
+            </p>
+            <div class="flex flex-wrap justify-center gap-6">
+                <button
+                    class="bg-primary hover:bg-orange-600 px-10 py-5 rounded-xl text-base font-bold uppercase tracking-widest transition-all">
+                    Apply for Training
+                </button>
+                <button
+                    class="bg-white/5 hover:bg-white/10 border border-white/10 px-10 py-5 rounded-xl text-base font-bold uppercase tracking-widest transition-all">
+                    Book a Consultation
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 px-6 lg:px-20 border-t border-white/5">
+        <div class="max-w-[1280px] mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <a href="../index.html" class="flex items-center gap-2">
+                <div class="size-6 bg-primary rounded flex items-center justify-center">
+                    <span class="material-symbols-outlined text-white text-sm">fitness_center</span>
+                </div>
+                <h2 class="text-lg font-800 tracking-tighter uppercase italic">Get Fit</h2>
+            </a>
+            <p class="text-gray-500 text-sm">© 2024 Get Fit Luxury Performance. All rights reserved.</p>
+            <div class="flex gap-6">
+                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                        class="material-symbols-outlined">public</span></a>
+                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                        class="material-symbols-outlined">smart_display</span></a>
+                <a class="text-gray-400 hover:text-primary transition-colors" href="#"><span
+                        class="material-symbols-outlined">alternate_email</span></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+
+</html>
